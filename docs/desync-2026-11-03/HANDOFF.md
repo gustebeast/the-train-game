@@ -22,7 +22,7 @@ Copied from `Documents\Warcraft III\Errors\2026-11-03 19.32.19 e9ff37dc\` (origi
 **Missing, and needed to pin it down:** the desync logs from the other three players (`Documents\Warcraft III\Logs\*_Desync.log` / `Errors\…` on their machines, from 19:32). Diffing their hash blocks against this one shows which subsystem split.
 
 ## Source
-Repo: `C:\Users\gus\Sync\Documents\Games\Warcraft3\TheTrainGame` (TypeScript → Lua). HEAD `80c8c3c` (2026-07-19), but the working tree has many uncommitted changes (src, `maps/TheTrainGame.w3x/*`). The BETA map was built from the working tree, not HEAD.
+This repo (TypeScript → Lua). Latest `main` before this handoff was `07bf3a5` (2026-10-27). The BETA map was built 2026-11-03 19:08, and it isn't known which exact commit it came from. Compare `evidence/TheTrainGameBETA.w3x`'s `war3map.lua` against a fresh build of `main` before trusting line numbers. The line refs below are from an older local checkout, so search by function name.
 
 ## Leads (unverified)
 1. **Startup save-catalog read**: `src/save.ts:398` `encodeDiskCatalog()`. Every client runs `InitGameCache(slotCacheFile(slot))` and `Preloader(slotSaveFile(slot))` for each slot during init. Preloader runs JASS from each player's own disk, so whatever a save file calls can differ per machine (players with different saves, or none). The code comment assumes only the read-back strings differ; check that the save files' content (what `Preload` writes) runs nothing that touches synced state or allocates handles. Then check that nothing uses local results before the `BlzSendSyncData` catalog arrives (`src/saveSync.ts:67`). This fits a turn-3 desync and also fits it being intermittent (it depends on whose saves exist).
