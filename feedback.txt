@@ -1,6 +1,18 @@
-Axe, pickaxe and bucket should show up on minimap
-If heroes die, creeps should be removed
-Two cars, one for tracks one for resources/crafting
-Item grants aren't working for heroes
-Peasant pathing should be slightly larger to not pass in 1x1 tile
-Despawn peasant on player leave
+- Need to vote for initial lobby selection (should only be red)
+- Crate shouldn't appear until summon hero ability is purchased
+- Train can be target of bridge ability
+- Setting to disable peasant deselection
+- Carry over train contents
+- Slight delay before train starts actually losing max HP
+- Keep water bucket full status between rounds
+- Train plays annoying sound when clicked
+- F1 to select peasant?
+- Icon changes based on stack size
+- Night falls message is weird
+- Give bucket to train and water block does fill and water train
+- Reroll shouldn't be in shop until heroes are
+- Build on top of peasants/materials
+- Using -lobby the train can lose HP and catch fire
+- Pick and axe should give +1 dmg
+- Gold for finishing camp isn't awarded
+- Are hero names numbered for a reason

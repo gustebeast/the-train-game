@@ -1,0 +1,163 @@
+<Application>Warcraft III
+<Exception.ProjectId>264
+<Exception.JiraProjectId>19202
+<Exception.JiraProjectKey>WAR3
+<Exception.BuildNumber>24371
+<Exception.Platform>Windows
+<Exception.DesktopOS>Win
+<BlizzardError.AffectsVersions>War III 3.0.1
+<BlizzardError.FixVersions>War III 3.0.X
+<BlizzardError.Source>Blizzard Error Report
+<BlizzardError.Language>English
+<Exception.IssueType>Exception
+<Exception.Priority>1
+<Process.Name>\Device\HarddiskVolume3\Program Files (x86)\Warcraft III\_retail_\x86_64\Warcraft III.exe
+<Process.Parent.Name>\Device\HarddiskVolume3\Program Files (x86)\Battle.net\Battle.net.exe
+<Process.Grandparent.Name>\Device\HarddiskVolume3\Program Files (x86)\Battle.net\Battle.net.exe
+<Process.CommandLine>"C:\Program Files (x86)\Warcraft III\_retail_\x86_64\Warcraft III.exe" -launch -uid w3
+<Mem.PhysicalUsed>2667 MB
+<Mem.VirtualUsed>10954 MB
+<Mem.Committed>3528 MB
+<Mem.PhysicalAvailable>5511 MB
+<Mem.VirtualAvailable>134206774 MB
+<Mem.PageAvailable>5539 MB
+
+<Exception.Summary:>
+Network desync on turn 00003 in game W3-EFE1723D-45EC-E45F-8391-2D1F3E470FBE4BFCB736
+<:Exception.Summary>
+<Exception.Assertion:>
+War3 build 7003
+War3 next presence tag 18341 next birth tag 23001
+War3 tempest checksum 598300ac
+War3 cheat checksum 00000000
+War3 combat checksum 00000000
+War3 net checksum 1292b41c
+War3 rand checksum 4d8eed54
+War3 unit checksum 00000000
+War3 game checksum 27e61fb1
+War3 item checksum 00000000
+War3 destructable checksum 00000000
+War3 upgrade checksum 315e7b81
+War3 witness checksum 00000000
+War3 world checksum 00000000
+War3 custom unit checksum 7c5f8ab4
+War3 custom item checksum a652be06
+War3 custom destructable checksum 1be9a362
+War3 custom doodad checksum 00000000
+War3 custom ability checksum 982d9f70
+War3 custom upgrade checksum fde2535f
+War3 custom misc checksum de4f29d4
+
+<:Exception.Assertion>
+<Exception.HashBlock:>
+Network desync on turn 00003 in game W3-EFE1723D-45EC-E45F-8391-2D1F3E470FBE4BFCB736
+<:Exception.HashBlock>
+
+<Definition> SD
+<Teen> 0
+<Map> <GameDocumentRoot>/Maps/Favorites/TheTrainGameBETA.w3x
+<PlayerCount> 7
+<PlayerAICount> 0
+<GameType> Custom
+<MapHash> 1f544f90363625968d7656f072ba50e426359e48
+<Race> Human
+<NetProvider> BNET
+
+<GxApi>Direct3D11
+<GPU.name>NVIDIA GeForce RTX 5090
+<GPU.vendor>NVIDIA
+<GPU.driverVersion>0x002000000010069c
+<GPU.vendorId>0x10de
+<GPU.deviceId>0x2b85
+<GPU.subsystemVendorId>0x1462
+<GPU.subsystemId>0x5303
+<GPU.revisionId>0xa1
+<GPU.type>Discrete
+<GPU.luid>000000000000e825
+<GPU.index>0
+<GPU.vram>32187 MB
+
+<SoundEngineProvider> FMOD4
+
+SoundDevices: 8
+
+Selected:
+SoundDevice: AMD Streaming Audio Device
+SoundDevice_Manufacturer: AMD
+SoundDevice_Error: 
+SoundDevice_Status: 3
+SoundDevice_LastError: 0
+
+SoundDevice: NVIDIA High Definition Audio
+SoundDevice_Manufacturer: NVIDIA
+SoundDevice_Error: 
+SoundDevice_Status: 3
+SoundDevice_LastError: 0
+
+SoundDevice: USB Audio Device
+SoundDevice_Manufacturer: (Generic USB Audio)
+SoundDevice_Error: 
+SoundDevice_Status: 3
+SoundDevice_LastError: 0
+
+SoundDevice: Steam Streaming Microphone
+SoundDevice_Manufacturer: Valve Corporation Audio DDK
+SoundDevice_Error: 
+SoundDevice_Status: 3
+SoundDevice_LastError: 0
+
+SoundDevice: High Definition Audio Device
+SoundDevice_Manufacturer: Microsoft
+SoundDevice_Error: 
+SoundDevice_Status: 3
+SoundDevice_LastError: 0
+
+SoundDevice: Steam Streaming Speakers
+SoundDevice_Manufacturer: Valve Corporation Audio DDK
+SoundDevice_Error: 
+SoundDevice_Status: 3
+SoundDevice_LastError: 0
+
+SoundDevice: NVIDIA Virtual Audio Device (Wave Extensible) (WDM)
+SoundDevice_Manufacturer: NVIDIA
+SoundDevice_Error: 
+SoundDevice_Status: 3
+SoundDevice_LastError: 0
+
+SoundDevice: AMD High Definition Audio Device
+SoundDevice_Manufacturer: Advanced Micro Devices
+SoundDevice_Error: 
+SoundDevice_Status: 3
+SoundDevice_LastError: 0
+
+SoundDrivers: 4
+
+Selected:
+<SoundDriver_Device> High Definition Audio Device
+<SoundDriver_Version> 10.0.26100.9711
+SoundDriver_Manufacturer: Microsoft
+SoundDriver_Provider: Microsoft
+SoundDriver_Name: HdAudio.sys
+SoundDriverDate: 20261010000000.******+***
+
+SoundDriver_Device: USB Audio Device
+SoundDriver_Version: 10.0.26100.9457
+SoundDriver_Manufacturer: Microsoft
+SoundDriver_Provider: Microsoft
+SoundDriver_Name: USBAUDIO.sys
+SoundDriverDate: 20260912000000.******+***
+
+SoundDriver_Device: AMD High Definition Audio Device
+SoundDriver_Version: 10.0.1.40
+SoundDriver_Manufacturer: Advanced Micro Devices
+SoundDriver_Provider: Advanced Micro Devices
+SoundDriver_Name: AtihdWT6.sys
+SoundDriverDate: 20250317000000.******+***
+
+SoundDriver_Device: NVIDIA High Definition Audio
+SoundDriver_Version: 1.4.6.3
+SoundDriver_Manufacturer: Microsoft
+SoundDriver_Provider: NVIDIA Corporation
+SoundDriver_Name: nvhda64v.sys
+SoundDriverDate: 20260723000000.******+***
+

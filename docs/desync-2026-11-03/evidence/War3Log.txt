@@ -1,0 +1,1200 @@
+11/3 19:28:59.985  GameMain Started
+11/3 19:28:59.985  Command Line: "C:\Program Files (x86)\Warcraft III\_retail_\x86_64\Warcraft III.exe" -launch -uid w3
+11/3 19:28:59.985  Current Directory: "C:\Program Files (x86)\Warcraft III\_retail_"
+11/3 19:29:00.683  Opening mod - War3.w3mod
+11/3 19:29:00.996  prism: Info: name: NVIDIA GeForce RTX 5090
+11/3 19:29:00.996  prism: Info: driverVersion: 0x002000000010069c
+11/3 19:29:00.996  prism: Info: driverDate: 2026-09-04
+11/3 19:29:00.996  prism: Info: vendorId: NVIDIA
+11/3 19:29:00.996  prism: Info: deviceId: 0x2b85
+11/3 19:29:00.996  prism: Info: subsystemVendorId: 0x1462
+11/3 19:29:00.996  prism: Info: subsystemId: 0x5303
+11/3 19:29:00.996  prism: Info: revisionId: 0xa1
+11/3 19:29:00.996  prism: Info: type: Discrete
+11/3 19:29:00.996  prism: Info: virtualizationMode: None
+11/3 19:29:00.996  prism: Info: luid: 000000000000e825
+11/3 19:29:00.996  prism: Info: index: 0
+11/3 19:29:00.996  prism: Info: PCI bus slot: 1
+11/3 19:29:00.996  prism: Info: Max queues: 1 graphics, 1 compute, 1 copy
+11/3 19:29:00.996  prism: Info: Hybrid Graphics: 0
+11/3 19:29:00.996  prism: Info: api: Dx11
+11/3 19:29:00.996  prism: Info: supported: 1
+11/3 19:29:00.996  prism: Info: vendorId: NVIDIA
+11/3 19:29:00.996  prism: Info: deviceId: 0x2b85
+11/3 19:29:00.996  prism: Info: nvidia.family: Blackwell
+11/3 19:29:00.996  prism: Info: nvidia.brand: Geforce RTX
+11/3 19:29:00.996  prism: Info: nvidia.driverVersion: 616.92
+11/3 19:29:00.996  prism: Info: nvidia.rayTracingCores: 0
+11/3 19:29:00.996  prism: Info: nvidia.tensorCores: 0
+11/3 19:29:00.996  prism: Info: windowsVersion: 11
+11/3 19:29:00.996  prism: Info: windowsBuildNumber: 26200
+11/3 19:29:00.996  prism: Info: dx11.driverCommandLists: 1
+11/3 19:29:00.996  prism: Info: dxFeatureLevel: 11.1
+11/3 19:29:00.996  prism: Info: typedUavLoadAdditionalFormats: 1
+11/3 19:29:00.996  prism: Info: preferredShaderModel: Dx50
+11/3 19:29:00.996  prism: Info: supportedShaderModels:
+11/3 19:29:00.996  prism: Info:   Dx40Level91
+11/3 19:29:00.996  prism: Info:   Dx40Level93
+11/3 19:29:00.996  prism: Info:   Dx40
+11/3 19:29:00.996  prism: Info:   Dx41
+11/3 19:29:00.996  prism: Info:   Dx50
+11/3 19:29:00.996  prism: Info: maxBufferSize: 4294967295
+11/3 19:29:00.996  prism: Info: max1dTextureSize: 16384
+11/3 19:29:00.996  prism: Info: max2dTextureSize: 16384
+11/3 19:29:00.996  prism: Info: maxCubeTextureSize: 16384
+11/3 19:29:00.996  prism: Info: max3dTextureSize: 2048
+11/3 19:29:00.996  prism: Info: maxArrayLayers: 2048
+11/3 19:29:00.996  prism: Info: maxCommandBufferPageSize: 0
+11/3 19:29:00.996  prism: Info: maxConstantBufferRange: 65536
+11/3 19:29:00.996  prism: Info: maxTypedBufferRange: 4294967295
+11/3 19:29:00.996  prism: Info: maxStructuredBufferRange: 4294967295
+11/3 19:29:00.996  prism: Info: drawIndirectArgsAlign: 4
+11/3 19:29:00.996  prism: Info: dispatchIndirectArgsAlign: 4
+11/3 19:29:00.996  prism: Info: constantBufferOffsetAlign: 256
+11/3 19:29:00.996  prism: Info: constantBufferViewSizeAlign: 256
+11/3 19:29:00.996  prism: Info: typedBufferOffsetAlign: 16
+11/3 19:29:00.996  prism: Info: structuredBufferOffsetAlign: 16
+11/3 19:29:00.996  prism: Info: bufferTextureCopyRowPitchAlign: 256
+11/3 19:29:00.996  prism: Info: bufferTextureCopyOffsetAlign: 1024
+11/3 19:29:00.996  prism: Info: rwBufferClearUintSupport: 7
+11/3 19:29:00.996  prism: Info: rwBufferClearFloatSupport: 4
+11/3 19:29:00.996  prism: Info: raytracingShaderIdentifierSize: 0
+11/3 19:29:00.996  prism: Info: raytracingShaderTableAlign: 64
+11/3 19:29:00.996  prism: Info: raytracingShaderRecordAlign: 32
+11/3 19:29:00.996  prism: Info: raytracingAccelerationStructureAlign: 256
+11/3 19:29:00.996  prism: Info: raytracingInstanceAlign: 256
+11/3 19:29:00.996  prism: Info: raytracingInstanceStride: 0
+11/3 19:29:00.996  prism: Info: raytracingGeometryTransformAlign: 16
+11/3 19:29:00.996  prism: Info: raytracingGeometryTransformStride: 0
+11/3 19:29:00.996  prism: Info: raytracingBoundingBoxAlign: 8
+11/3 19:29:00.996  prism: Info: raytracingTriangleFanAlign: 0
+11/3 19:29:00.996  prism: Info: maxAnisotropy: 16
+11/3 19:29:00.996  prism: Info: maxColorAttachments: 8
+11/3 19:29:00.996  prism: Info: maxVertexShaderAttributes: 32
+11/3 19:29:00.996  prism: Info: minWaveLaneCount: 0
+11/3 19:29:00.996  prism: Info: maxWaveLaneCount: 0
+11/3 19:29:00.996  prism: Info: maxTraceRecursionDepth: 0
+11/3 19:29:00.996  prism: Info: maxViewportExtent: 65535x65535
+11/3 19:29:00.996  prism: Info: minViewportBounds: -32768
+11/3 19:29:00.996  prism: Info: maxViewportBounds: 32767
+11/3 19:29:00.996  prism: Info: minLodBias: -16
+11/3 19:29:00.996  prism: Info: maxLodBias: 15.99
+11/3 19:29:00.996  prism: Info: maxLodSnap: 0
+11/3 19:29:00.996  prism: Info: shaderRWTier: 5
+11/3 19:29:00.996  prism: Info: resourceBindingTier: 0
+11/3 19:29:00.996  prism: Info: resourceHeapTier: 0
+11/3 19:29:00.996  prism: Info: raytracingTier: 0
+11/3 19:29:00.996  prism: Info: variableRateShadingTier: 0
+11/3 19:29:00.996  prism: Info: meshShaderTier: 0
+11/3 19:29:00.996  prism: Info: synchronizationTier: 0
+11/3 19:29:00.996  prism: Info: bundleCmdListTier: 0
+11/3 19:29:00.996  prism: Info: minMaxFilterOps: 1
+11/3 19:29:00.996  prism: Info: mirrorOnce: 1
+11/3 19:29:00.996  prism: Info: borderColor: 1
+11/3 19:29:00.996  prism: Info: minLod: 1
+11/3 19:29:00.996  prism: Info: maxLod: 1
+11/3 19:29:00.996  prism: Info: fractionalMinLod: 1
+11/3 19:29:00.996  prism: Info: lodBias: 1
+11/3 19:29:00.996  prism: Info: multiMipRWTextureView: 0
+11/3 19:29:00.996  prism: Info: dualSrcBlend: 1
+11/3 19:29:00.996  prism: Info: separateAlphaBlend: 1
+11/3 19:29:00.996  prism: Info: alphaToCoverage: 1
+11/3 19:29:00.996  prism: Info: independentBlend: 1
+11/3 19:29:00.996  prism: Info: wireframe: 1
+11/3 19:29:00.996  prism: Info: depthBiasClamp: 1
+11/3 19:29:00.996  prism: Info: depthClamp: 1
+11/3 19:29:00.996  prism: Info: depthBoundsTest: 1
+11/3 19:29:00.996  prism: Info: stencilTextureView: 1
+11/3 19:29:00.996  prism: Info: geometryShader: 0
+11/3 19:29:00.996  prism: Info: tessellationShader: 0
+11/3 19:29:00.996  prism: Info: computeShader: 1
+11/3 19:29:00.996  prism: Info: tileShader: 0
+11/3 19:29:00.996  prism: Info: explicitShaderEntryPoint: 0
+11/3 19:29:00.996  prism: Info: programmableSamplePositions: 0
+11/3 19:29:00.996  prism: Info: instancing: 1
+11/3 19:29:00.996  prism: Info: baseVertex: 1
+11/3 19:29:00.996  prism: Info: baseInstance: 1
+11/3 19:29:00.996  prism: Info: drawIndirect: 1
+11/3 19:29:00.996  prism: Info: drawIndirectBaseInstance: 1
+11/3 19:29:00.996  prism: Info: drawIndirectCountBuffer: 0
+11/3 19:29:00.996  prism: Info: deviceLocalConstantBufferOffsets: 1
+11/3 19:29:00.996  prism: Info: deviceLocalQueries: 0
+11/3 19:29:00.996  prism: Info: overlappingOcclusionQueries: 1
+11/3 19:29:00.996  prism: Info: precision16Bits: 1
+11/3 19:29:00.996  prism: Info: rasterOrderViews: 1
+11/3 19:29:00.996  prism: Info: exclusiveFullscreen: 1
+11/3 19:29:00.996  prism: Info: uma: 0
+11/3 19:29:00.996  prism: Info: streamOut: 1
+11/3 19:29:00.996  prism: Info: barycentrics: 0
+11/3 19:29:00.996  prism: Info: placedUploads: 0
+11/3 19:29:00.996  prism: Info: frameCaptureToTool: 0
+11/3 19:29:00.996  prism: Info: frameCaptureToFile: 0
+11/3 19:29:00.996  prism: Info: waveOps: 0
+11/3 19:29:00.996  prism: Info: clockCalibration: 0
+11/3 19:29:00.996  prism: Info: schedulableSwapChain: 0
+11/3 19:29:00.996  prism: Info: pipelineStageFlagsIgnored: 0
+11/3 19:29:00.996  prism: Info: swapChainVsyncThresholdTop: 0
+11/3 19:29:00.996  prism: Info: swapChainVsyncThresholdBottom: 0
+11/3 19:29:00.996  prism: Info: multiShaderStageBinding: 0
+11/3 19:29:00.996  prism: Info: commonStatePromotion: 0
+11/3 19:29:00.996  prism: Info: generateMips: 1
+11/3 19:29:00.996  prism: Info: offlineBvh: 0
+11/3 19:29:00.996  prism: Info: registerSpaces: 0
+11/3 19:29:00.996  prism: Info: unboundedRanges: 0
+11/3 19:29:00.996  prism: Info: conservativeRaster: 0
+11/3 19:29:00.996  prism: Info: supportedQueries:
+11/3 19:29:00.996  prism: Info:   BinaryOcclusion
+11/3 19:29:00.996  prism: Info:   CountingOcclusion
+11/3 19:29:00.996  prism: Info:   Timestamp
+11/3 19:29:00.996  prism: Info: supportedPresentStatistics:
+11/3 19:29:00.996  prism: Info:   VBlankInterval
+11/3 19:29:00.996  prism: Info:   VBlankTime
+11/3 19:29:01.239  Searching for display mode: { display: 0, width: 3840, height: 2160, bpp: 32, refreshrate: 240 }
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 800, height: 600, bpp: 32, refreshrate: 48 }, err: 18886718
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 800, height: 600, bpp: 32, refreshrate: 60 }, err: 18885950
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 800, height: 600, bpp: 32, refreshrate: 75 }, err: 18884990
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 800, height: 600, bpp: 32, refreshrate: 100 }, err: 18883390
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 800, height: 600, bpp: 32, refreshrate: 120 }, err: 18882110
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 800, height: 600, bpp: 32, refreshrate: 240 }, err: 18874430
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1024, height: 768, bpp: 32, refreshrate: 48 }, err: 17313854
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1024, height: 768, bpp: 32, refreshrate: 60 }, err: 17313086
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1024, height: 768, bpp: 32, refreshrate: 75 }, err: 17312126
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1024, height: 768, bpp: 32, refreshrate: 100 }, err: 17310526
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1024, height: 768, bpp: 32, refreshrate: 120 }, err: 17309246
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1024, height: 768, bpp: 32, refreshrate: 240 }, err: 17301566
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1152, height: 864, bpp: 32, refreshrate: 48 }, err: 16396350
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1152, height: 864, bpp: 32, refreshrate: 60 }, err: 16395582
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1152, height: 864, bpp: 32, refreshrate: 75 }, err: 16394622
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1152, height: 864, bpp: 32, refreshrate: 100 }, err: 16393022
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1152, height: 864, bpp: 32, refreshrate: 120 }, err: 16391742
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1152, height: 864, bpp: 32, refreshrate: 240 }, err: 16384062
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1176, height: 664, bpp: 32, refreshrate: 48 }, err: 17117246
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1176, height: 664, bpp: 32, refreshrate: 50 }, err: 17117118
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1176, height: 664, bpp: 32, refreshrate: 60 }, err: 17116478
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1176, height: 664, bpp: 32, refreshrate: 75 }, err: 17115518
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1176, height: 664, bpp: 32, refreshrate: 100 }, err: 17113918
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1176, height: 664, bpp: 32, refreshrate: 120 }, err: 17112638
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1176, height: 664, bpp: 32, refreshrate: 240 }, err: 17104958
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 720, bpp: 32, refreshrate: 48 }, err: 16461886
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 720, bpp: 32, refreshrate: 50 }, err: 16461758
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 720, bpp: 32, refreshrate: 60 }, err: 16461118
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 720, bpp: 32, refreshrate: 75 }, err: 16460158
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 720, bpp: 32, refreshrate: 100 }, err: 16458558
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 720, bpp: 32, refreshrate: 120 }, err: 16457278
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 720, bpp: 32, refreshrate: 240 }, err: 16449598
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 768, bpp: 32, refreshrate: 48 }, err: 16265278
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 768, bpp: 32, refreshrate: 60 }, err: 16264510
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 768, bpp: 32, refreshrate: 75 }, err: 16263550
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 768, bpp: 32, refreshrate: 100 }, err: 16261950
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 768, bpp: 32, refreshrate: 120 }, err: 16260670
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 768, bpp: 32, refreshrate: 240 }, err: 16252990
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 800, bpp: 32, refreshrate: 48 }, err: 16134206
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 800, bpp: 32, refreshrate: 60 }, err: 16133438
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 800, bpp: 32, refreshrate: 75 }, err: 16132478
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 800, bpp: 32, refreshrate: 100 }, err: 16130878
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 800, bpp: 32, refreshrate: 120 }, err: 16129598
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 800, bpp: 32, refreshrate: 240 }, err: 16121918
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 960, bpp: 32, refreshrate: 48 }, err: 15478846
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 960, bpp: 32, refreshrate: 60 }, err: 15478078
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 960, bpp: 32, refreshrate: 75 }, err: 15477118
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 960, bpp: 32, refreshrate: 100 }, err: 15475518
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 960, bpp: 32, refreshrate: 120 }, err: 15474238
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1280, height: 960, bpp: 32, refreshrate: 240 }, err: 15466558
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1360, height: 768, bpp: 32, refreshrate: 48 }, err: 15937598
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1360, height: 768, bpp: 32, refreshrate: 60 }, err: 15936830
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1360, height: 768, bpp: 32, refreshrate: 75 }, err: 15935870
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1360, height: 768, bpp: 32, refreshrate: 100 }, err: 15934270
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1360, height: 768, bpp: 32, refreshrate: 120 }, err: 15932990
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1360, height: 768, bpp: 32, refreshrate: 240 }, err: 15925310
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1366, height: 768, bpp: 32, refreshrate: 48 }, err: 15872062
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1366, height: 768, bpp: 32, refreshrate: 60 }, err: 15871294
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1366, height: 768, bpp: 32, refreshrate: 75 }, err: 15870334
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1366, height: 768, bpp: 32, refreshrate: 100 }, err: 15868734
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1366, height: 768, bpp: 32, refreshrate: 120 }, err: 15867454
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1366, height: 768, bpp: 32, refreshrate: 240 }, err: 15859774
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1440, height: 1080, bpp: 32, refreshrate: 24 }, err: 14300734
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1440, height: 1080, bpp: 32, refreshrate: 25 }, err: 14300670
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1440, height: 1080, bpp: 32, refreshrate: 30 }, err: 14300350
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1440, height: 1080, bpp: 32, refreshrate: 48 }, err: 14299198
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1440, height: 1080, bpp: 32, refreshrate: 50 }, err: 14299070
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1440, height: 1080, bpp: 32, refreshrate: 60 }, err: 14298430
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1440, height: 1080, bpp: 32, refreshrate: 75 }, err: 14297470
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1440, height: 1080, bpp: 32, refreshrate: 100 }, err: 14295870
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1440, height: 1080, bpp: 32, refreshrate: 120 }, err: 14294590
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1440, height: 1080, bpp: 32, refreshrate: 240 }, err: 14286910
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 900, bpp: 32, refreshrate: 48 }, err: 14364734
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 900, bpp: 32, refreshrate: 60 }, err: 14363966
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 900, bpp: 32, refreshrate: 75 }, err: 14363006
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 900, bpp: 32, refreshrate: 100 }, err: 14361406
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 900, bpp: 32, refreshrate: 120 }, err: 14360126
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 900, bpp: 32, refreshrate: 240 }, err: 14352446
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1024, bpp: 32, refreshrate: 24 }, err: 13907518
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1024, bpp: 32, refreshrate: 25 }, err: 13907454
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1024, bpp: 32, refreshrate: 30 }, err: 13907134
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1024, bpp: 32, refreshrate: 48 }, err: 13905982
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1024, bpp: 32, refreshrate: 50 }, err: 13905854
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1024, bpp: 32, refreshrate: 60 }, err: 13905214
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1024, bpp: 32, refreshrate: 75 }, err: 13904254
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1024, bpp: 32, refreshrate: 100 }, err: 13902654
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1024, bpp: 32, refreshrate: 120 }, err: 13901374
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1024, bpp: 32, refreshrate: 240 }, err: 13893694
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1200, bpp: 32, refreshrate: 48 }, err: 13185086
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1200, bpp: 32, refreshrate: 60 }, err: 13184318
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1200, bpp: 32, refreshrate: 75 }, err: 13183358
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1200, bpp: 32, refreshrate: 100 }, err: 13181758
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1200, bpp: 32, refreshrate: 120 }, err: 13180478
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1600, height: 1200, bpp: 32, refreshrate: 240 }, err: 13172798
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1680, height: 1050, bpp: 32, refreshrate: 24 }, err: 13448766
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1680, height: 1050, bpp: 32, refreshrate: 25 }, err: 13448702
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1680, height: 1050, bpp: 32, refreshrate: 30 }, err: 13448382
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1680, height: 1050, bpp: 32, refreshrate: 48 }, err: 13447230
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1680, height: 1050, bpp: 32, refreshrate: 50 }, err: 13447102
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1680, height: 1050, bpp: 32, refreshrate: 60 }, err: 13446462
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1680, height: 1050, bpp: 32, refreshrate: 75 }, err: 13445502
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1680, height: 1050, bpp: 32, refreshrate: 100 }, err: 13443902
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1680, height: 1050, bpp: 32, refreshrate: 120 }, err: 13442622
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1680, height: 1050, bpp: 32, refreshrate: 240 }, err: 13434942
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1080, bpp: 32, refreshrate: 24 }, err: 12334654
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1080, bpp: 32, refreshrate: 25 }, err: 12334590
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1080, bpp: 32, refreshrate: 30 }, err: 12334270
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1080, bpp: 32, refreshrate: 48 }, err: 12333118
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1080, bpp: 32, refreshrate: 50 }, err: 12332990
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1080, bpp: 32, refreshrate: 60 }, err: 12332350
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1080, bpp: 32, refreshrate: 75 }, err: 12331390
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1080, bpp: 32, refreshrate: 100 }, err: 12329790
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1080, bpp: 32, refreshrate: 120 }, err: 12328510
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1080, bpp: 32, refreshrate: 240 }, err: 12320830
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1200, bpp: 32, refreshrate: 48 }, err: 11874366
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1200, bpp: 32, refreshrate: 60 }, err: 11873598
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1200, bpp: 32, refreshrate: 75 }, err: 11872638
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1200, bpp: 32, refreshrate: 100 }, err: 11871038
+11/3 19:29:01.271  Testing Display Mode: { display: 0, width: 1920, height: 1200, bpp: 32, refreshrate: 120 }, err: 11869758
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 1920, height: 1200, bpp: 32, refreshrate: 240 }, err: 11862078
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 1920, height: 1440, bpp: 32, refreshrate: 48 }, err: 10891326
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 1920, height: 1440, bpp: 32, refreshrate: 60 }, err: 10890558
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 1920, height: 1440, bpp: 32, refreshrate: 75 }, err: 10889598
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 1920, height: 1440, bpp: 32, refreshrate: 100 }, err: 10887998
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 1920, height: 1440, bpp: 32, refreshrate: 120 }, err: 10886718
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 1920, height: 1440, bpp: 32, refreshrate: 240 }, err: 10879038
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2048, height: 1536, bpp: 32, refreshrate: 24 }, err: 9975358
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2048, height: 1536, bpp: 32, refreshrate: 25 }, err: 9975294
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2048, height: 1536, bpp: 32, refreshrate: 30 }, err: 9974974
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2048, height: 1536, bpp: 32, refreshrate: 48 }, err: 9973822
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2048, height: 1536, bpp: 32, refreshrate: 50 }, err: 9973694
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2048, height: 1536, bpp: 32, refreshrate: 60 }, err: 9973054
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2048, height: 1536, bpp: 32, refreshrate: 75 }, err: 9972094
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2048, height: 1536, bpp: 32, refreshrate: 100 }, err: 9970494
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2048, height: 1536, bpp: 32, refreshrate: 120 }, err: 9969214
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2048, height: 1536, bpp: 32, refreshrate: 240 }, err: 9961534
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1440, bpp: 32, refreshrate: 48 }, err: 8269886
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1440, bpp: 32, refreshrate: 60 }, err: 8269118
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1440, bpp: 32, refreshrate: 75 }, err: 8268158
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1440, bpp: 32, refreshrate: 100 }, err: 8266558
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1440, bpp: 32, refreshrate: 120 }, err: 8265278
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1440, bpp: 32, refreshrate: 240 }, err: 8257598
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1600, bpp: 32, refreshrate: 24 }, err: 7616062
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1600, bpp: 32, refreshrate: 25 }, err: 7615998
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1600, bpp: 32, refreshrate: 30 }, err: 7615678
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1600, bpp: 32, refreshrate: 48 }, err: 7614526
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1600, bpp: 32, refreshrate: 50 }, err: 7614398
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1600, bpp: 32, refreshrate: 60 }, err: 7613758
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1600, bpp: 32, refreshrate: 75 }, err: 7612798
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1600, bpp: 32, refreshrate: 100 }, err: 7611198
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1600, bpp: 32, refreshrate: 120 }, err: 7609918
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 2560, height: 1600, bpp: 32, refreshrate: 240 }, err: 7602238
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 3840, height: 2160, bpp: 32, refreshrate: 24 }, err: 13886
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 3840, height: 2160, bpp: 32, refreshrate: 25 }, err: 13822
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 3840, height: 2160, bpp: 32, refreshrate: 30 }, err: 13502
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 3840, height: 2160, bpp: 32, refreshrate: 48 }, err: 12350
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 3840, height: 2160, bpp: 32, refreshrate: 50 }, err: 12222
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 3840, height: 2160, bpp: 32, refreshrate: 60 }, err: 11582
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 3840, height: 2160, bpp: 32, refreshrate: 75 }, err: 10622
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 3840, height: 2160, bpp: 32, refreshrate: 100 }, err: 9022
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 3840, height: 2160, bpp: 32, refreshrate: 120 }, err: 7742
+11/3 19:29:01.287  Testing Display Mode: { display: 0, width: 3840, height: 2160, bpp: 32, refreshrate: 240 }, err: 62
+11/3 19:29:02.573  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/(1)SplatterTD2.0.w3x
+11/3 19:29:02.573  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/(1)SplatterTD2.0.w3x
+11/3 19:29:02.573  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/(10) Pudge Wars v2.03d.w3x
+11/3 19:29:02.573  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/(10) Pudge Wars v2.03d.w3x
+11/3 19:29:02.585  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/(10)slayers_defense43f4O.w3x
+11/3 19:29:02.585  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/(10)slayers_defense43f4O.w3x
+11/3 19:29:02.585  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/(12) Icegliders 1.3.w3m
+11/3 19:29:02.585  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/(12) Icegliders 1.3.w3m
+11/3 19:29:02.585  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/(12)Super Ice Crown Lastest Version.w3x
+11/3 19:29:02.585  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/(12)Super Ice Crown Lastest Version.w3x
+11/3 19:29:02.585  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/(2)MeltingValley(1).w3x
+11/3 19:29:02.585  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/(2)MeltingValley(1).w3x
+11/3 19:29:02.605  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/(20 players) Orcs Gladiators Revenge 1.37ca.w3x
+11/3 19:29:02.605  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/(20 players) Orcs Gladiators Revenge 1.37ca.w3x
+11/3 19:29:02.605  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/(4)BurbenogTDv2.34eLegen.w3x
+11/3 19:29:02.605  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/(4)BurbenogTDv2.34eLegen.w3x
+11/3 19:29:02.605  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/(8)Uther Party Ultima-X fix 0.68.w3x
+11/3 19:29:02.605  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/(8)Uther Party Ultima-X fix 0.68.w3x
+11/3 19:29:02.618  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/(8)Uther Party Ultima-X fix 0.69.w3x
+11/3 19:29:02.618  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/(8)Uther Party Ultima-X fix 0.69.w3x
+11/3 19:29:02.618  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/(8)Uther Party Ultima-X fix0.66.w3x
+11/3 19:29:02.618  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/(8)Uther Party Ultima-X fix0.66.w3x
+11/3 19:29:02.618  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/...(11) FK Escape 2.10F.w3x
+11/3 19:29:02.618  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/...(11) FK Escape 2.10F.w3x
+11/3 19:29:02.630  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/101 Rounds v2.91.w3m
+11/3 19:29:02.630  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/101 Rounds v2.91.w3m
+11/3 19:29:02.630  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/1Green CIircle TD 2025.w3x
+11/3 19:29:02.630  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/1Green CIircle TD 2025.w3x
+11/3 19:29:02.630  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/2MeltingValley1.w3x
+11/3 19:29:02.630  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/2MeltingValley1.w3x
+11/3 19:29:02.630  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/66407_JARv1.01a ENG.w3x
+11/3 19:29:02.630  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/66407_JARv1.01a ENG.w3x
+11/3 19:29:02.649  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/7 Blademasters - New Shores v11.7.w3x
+11/3 19:29:02.649  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/7 Blademasters - New Shores v11.7.w3x
+11/3 19:29:02.649  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/7 Blademasters XXI - The Golden Army.w3x
+11/3 19:29:02.649  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/7 Blademasters XXI - The Golden Army.w3x
+11/3 19:29:02.649  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/8 Hero Siege Ashenvale v3.w3x
+11/3 19:29:02.649  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/8 Hero Siege Ashenvale v3.w3x
+11/3 19:29:02.663  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/8 Heroes v5.20.w3x
+11/3 19:29:02.663  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/8 Heroes v5.20.w3x
+11/3 19:29:02.663  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/8BitRaid_8.2pReforgedEnglish1.0.w3x
+11/3 19:29:02.663  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/8BitRaid_8.2pReforgedEnglish1.0.w3x
+11/3 19:29:02.663  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/A Warchasers Sylvanas 2025.w3x
+11/3 19:29:02.663  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/A Warchasers Sylvanas 2025.w3x
+11/3 19:29:02.680  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/A Warchasers Sylvanas 2025~1.w3x
+11/3 19:29:02.680  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/A Warchasers Sylvanas 2025~1.w3x
+11/3 19:29:02.680  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Angel Samurai X v38b9.w3x
+11/3 19:29:02.680  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Angel Samurai X v38b9.w3x
+11/3 19:29:02.680  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Archer Survival v2.7.w3x
+11/3 19:29:02.680  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Archer Survival v2.7.w3x
+11/3 19:29:02.697  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/ART OF DEFENSE 3.4 Ultra.w3x
+11/3 19:29:02.697  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/ART OF DEFENSE 3.4 Ultra.w3x
+11/3 19:29:02.697  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Art of Defense Heroes 4v4.w3x
+11/3 19:29:02.697  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Art of Defense Heroes 4v4.w3x
+11/3 19:29:02.708  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/ASMD.w3m
+11/3 19:29:02.708  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/ASMD.w3m
+11/3 19:29:02.708  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Assault The Throne 2.3.3.w3x
+11/3 19:29:02.708  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Assault The Throne 2.3.3.w3x
+11/3 19:29:02.727  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Axe Wars [Revolution 5].w3x
+11/3 19:29:02.727  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Axe Wars [Revolution 5].w3x
+11/3 19:29:02.727  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Azeroth_Heroes_Survival 2.8c.w3x
+11/3 19:29:02.727  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Azeroth_Heroes_Survival 2.8c.w3x
+11/3 19:29:02.792  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Battleships Crossfire 5.14 Beta 3.w3x
+11/3 19:29:02.792  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Battleships Crossfire 5.14 Beta 3.w3x
+11/3 19:29:02.811  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Battle_at_Hyjal_2.07c.w3x
+11/3 19:29:02.811  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Battle_at_Hyjal_2.07c.w3x
+11/3 19:29:02.824  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Battle_at_Hyjal_2.08.w3x
+11/3 19:29:02.824  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Battle_at_Hyjal_2.08.w3x
+11/3 19:29:02.839  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Bayus Firestorm TD A64.w3x
+11/3 19:29:02.839  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Bayus Firestorm TD A64.w3x
+11/3 19:29:02.850  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/BbulleReversev.16983.w3x
+11/3 19:29:02.850  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/BbulleReversev.16983.w3x
+11/3 19:29:02.850  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/BbulleReversev.16984.w3x
+11/3 19:29:02.850  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/BbulleReversev.16984.w3x
+11/3 19:29:02.850  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Binders v3.0 (Final).w3x
+11/3 19:29:02.850  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Binders v3.0 (Final).w3x
+11/3 19:29:02.850  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Bleed TD 0.50.w3x
+11/3 19:29:02.850  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Bleed TD 0.50.w3x
+11/3 19:29:02.868  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Bleed TD 0.53.w3x
+11/3 19:29:02.868  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Bleed TD 0.53.w3x
+11/3 19:29:02.868  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Bleed TD 1.22.w3x
+11/3 19:29:02.868  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Bleed TD 1.22.w3x
+11/3 19:29:02.868  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Bleed TD 1.36.w3x
+11/3 19:29:02.868  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Bleed TD 1.36.w3x
+11/3 19:29:02.886  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Blue TD 2025.w3x
+11/3 19:29:02.886  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Blue TD 2025.w3x
+11/3 19:29:02.886  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Boss Battle 1.10.w3x
+11/3 19:29:02.886  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Boss Battle 1.10.w3x
+11/3 19:29:02.908  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Boss Battle 1.8.1T.w3x
+11/3 19:29:02.908  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Boss Battle 1.8.1T.w3x
+11/3 19:29:02.927  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Boss Battle 1.9.w3x
+11/3 19:29:02.927  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Boss Battle 1.9.w3x
+11/3 19:29:02.943  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/BurbenOG 4I8 Player TD v3.9.w3x
+11/3 19:29:02.943  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/BurbenOG 4I8 Player TD v3.9.w3x
+11/3 19:29:02.943  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/CastleDefenseTHIRI_99N5.w3m
+11/3 19:29:02.943  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/CastleDefenseTHIRI_99N5.w3m
+11/3 19:29:02.966  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/CastleDefenseTHIRI_99O9.w3m
+11/3 19:29:02.966  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/CastleDefenseTHIRI_99O9.w3m
+11/3 19:29:02.982  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Castle_Defense_THIRI_99k3.w3m
+11/3 19:29:02.982  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Castle_Defense_THIRI_99k3.w3m
+11/3 19:29:03.005  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Castle_Fight_Perks_Edition_v9.30.w3x
+11/3 19:29:03.005  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Castle_Fight_Perks_Edition_v9.30.w3x
+11/3 19:29:03.023  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Caterparty 2024 v1.00.w3x
+11/3 19:29:03.023  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Caterparty 2024 v1.00.w3x
+11/3 19:29:03.023  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Caterparty 2024 v1.73.w3x
+11/3 19:29:03.023  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Caterparty 2024 v1.73.w3x
+11/3 19:29:03.036  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Caterparty 2025 v2.30.w3x
+11/3 19:29:03.036  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Caterparty 2025 v2.30.w3x
+11/3 19:29:03.036  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/CHSV_aZ2.6 M9.8.17 Reforged.w3x
+11/3 19:29:03.036  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/CHSV_aZ2.6 M9.8.17 Reforged.w3x
+11/3 19:29:03.061  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Computer_Battle_RE18.w3x
+11/3 19:29:03.061  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Computer_Battle_RE18.w3x
+11/3 19:29:03.061  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Continental Slide v1.9.w3x
+11/3 19:29:03.061  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Continental Slide v1.9.w3x
+11/3 19:29:03.068  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Custom Team Survival Zero Edition.w3x
+11/3 19:29:03.068  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Custom Team Survival Zero Edition.w3x
+11/3 19:29:03.068  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/CustomTeamSurvivalEnchanced5.36.w3x
+11/3 19:29:03.068  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/CustomTeamSurvivalEnchanced5.36.w3x
+11/3 19:29:03.091  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/CustomTeamSurvivalEnchancedZ1.00.w3x
+11/3 19:29:03.091  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/CustomTeamSurvivalEnchancedZ1.00.w3x
+11/3 19:29:03.102  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Custom_Castle_Defense_v10.8.0p (1).w3x
+11/3 19:29:03.102  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Custom_Castle_Defense_v10.8.0p (1).w3x
+11/3 19:29:03.102  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Custom_Castle_Defense_v10.8.0p.w3x
+11/3 19:29:03.102  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Custom_Castle_Defense_v10.8.0p.w3x
+11/3 19:29:03.102  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Custom_Castle_Defense_v10.8.0p~1.w3x
+11/3 19:29:03.102  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Custom_Castle_Defense_v10.8.0p~1.w3x
+11/3 19:29:03.115  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Custom_Castle_Defense_v10.8.0q.w3x
+11/3 19:29:03.115  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Custom_Castle_Defense_v10.8.0q.w3x
+11/3 19:29:03.115  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dalaran Crossing.w3x
+11/3 19:29:03.115  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dalaran Crossing.w3x
+11/3 19:29:03.115  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dalaran_Siege_v1.17g.w3x
+11/3 19:29:03.115  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dalaran_Siege_v1.17g.w3x
+11/3 19:29:03.134  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dalaran_Siege_v1.17h.w3x
+11/3 19:29:03.134  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dalaran_Siege_v1.17h.w3x
+11/3 19:29:03.134  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dark Deeds Redux B81.w3x
+11/3 19:29:03.134  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dark Deeds Redux B81.w3x
+11/3 19:29:03.147  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dark Deeds Redux B84.w3x
+11/3 19:29:03.147  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dark Deeds Redux B84.w3x
+11/3 19:29:03.147  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darkest_Dungeon_REV_1.3.7b.w3x
+11/3 19:29:03.147  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darkest_Dungeon_REV_1.3.7b.w3x
+11/3 19:29:03.171  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/DarkLegacy3.47a.w3x
+11/3 19:29:03.171  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/DarkLegacy3.47a.w3x
+11/3 19:29:03.184  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/DarkLegacy3.51a.w3x
+11/3 19:29:03.184  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/DarkLegacy3.51a.w3x
+11/3 19:29:03.199  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darkness Reborn v2.8 English.w3x
+11/3 19:29:03.199  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darkness Reborn v2.8 English.w3x
+11/3 19:29:03.199  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darkspear Islands.w3x
+11/3 19:29:03.199  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darkspear Islands.w3x
+11/3 19:29:03.209  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darky0.56c.w3x
+11/3 19:29:03.209  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darky0.56c.w3x
+11/3 19:29:03.209  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darwin's Island TFT v2.48c.w3x
+11/3 19:29:03.209  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darwin's Island TFT v2.48c.w3x
+11/3 19:29:03.209  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darwin's Island v3.w3x
+11/3 19:29:03.209  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darwin's Island v3.w3x
+11/3 19:29:03.226  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darwins Island 2.58A.w3x
+11/3 19:29:03.226  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Darwins Island 2.58A.w3x
+11/3 19:29:03.226  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/DeepSeaOnline4.1i_Eng.w3x
+11/3 19:29:03.226  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/DeepSeaOnline4.1i_Eng.w3x
+11/3 19:29:03.226  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Defend from the ants 1.3e.w3m
+11/3 19:29:03.226  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Defend from the ants 1.3e.w3m
+11/3 19:29:03.242  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Demon Circle TD 2024 v0.15.w3x
+11/3 19:29:03.242  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Demon Circle TD 2024 v0.15.w3x
+11/3 19:29:03.242  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Descend v1.4.1.w3x
+11/3 19:29:03.242  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Descend v1.4.1.w3x
+11/3 19:29:03.242  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Direct_Strike_6.1.3a.w3x
+11/3 19:29:03.242  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Direct_Strike_6.1.3a.w3x
+11/3 19:29:03.260  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Direct_Strike_6.3.2.w3x
+11/3 19:29:03.260  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Direct_Strike_6.3.2.w3x
+11/3 19:29:03.260  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dismembered TD.w3x
+11/3 19:29:03.260  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dismembered TD.w3x
+11/3 19:29:03.274  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/DisorderedTimelinev1.5.0_ENv1.0.w3x
+11/3 19:29:03.274  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/DisorderedTimelinev1.5.0_ENv1.0.w3x
+11/3 19:29:03.274  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dodge Baby Dodge [v1.9].w3x
+11/3 19:29:03.274  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dodge Baby Dodge [v1.9].w3x
+11/3 19:29:03.274  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dodge Baby Dodge [v2.8].w3x
+11/3 19:29:03.274  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dodge Baby Dodge [v2.8].w3x
+11/3 19:29:03.288  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dragon Nest TD 2.5.w3x
+11/3 19:29:03.288  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Dragon Nest TD 2.5.w3x
+11/3 19:29:03.288  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/DRT-V3-ENG-FINAL.w3x
+11/3 19:29:03.288  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/DRT-V3-ENG-FINAL.w3x
+11/3 19:29:03.311  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Drug Smugglers v2.11.w3m
+11/3 19:29:03.311  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Drug Smugglers v2.11.w3m
+11/3 19:29:03.311  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/DwarvenMonsterSlayers105.w3x
+11/3 19:29:03.311  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/DwarvenMonsterSlayers105.w3x
+11/3 19:29:03.325  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/EldritchTemple-HDef-1.2pub.w3x
+11/3 19:29:03.325  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/EldritchTemple-HDef-1.2pub.w3x
+11/3 19:29:03.325  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Element TD 4.3d beta 6.w3x
+11/3 19:29:03.325  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Element TD 4.3d beta 6.w3x
+11/3 19:29:03.334  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Element TD 4.3e_prot.w3x
+11/3 19:29:03.334  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Element TD 4.3e_prot.w3x
+11/3 19:29:03.400  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Elementalist_Defense_1.30.w3x
+11/3 19:29:03.400  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Elementalist_Defense_1.30.w3x
+11/3 19:29:03.494  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Empire V1.3.w3x
+11/3 19:29:03.494  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Empire V1.3.w3x
+11/3 19:29:03.520  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Enfos_MT_V202BetaV2.w3x
+11/3 19:29:03.520  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Enfos_MT_V202BetaV2.w3x
+11/3 19:29:03.526  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Escape Gay Space v1.8.w3x
+11/3 19:29:03.526  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Escape Gay Space v1.8.w3x
+11/3 19:29:03.526  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/etales2.0.1rl.w3x
+11/3 19:29:03.526  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/etales2.0.1rl.w3x
+11/3 19:29:03.549  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Fall of Rome1.06.w3x
+11/3 19:29:03.549  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Fall of Rome1.06.w3x
+11/3 19:29:03.565  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Family Guy Maul v7.1 NS.w3x
+11/3 19:29:03.565  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Family Guy Maul v7.1 NS.w3x
+11/3 19:29:03.570  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Fish RPG 1.97 eng.w3x
+11/3 19:29:03.570  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Fish RPG 1.97 eng.w3x
+11/3 19:29:03.570  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Fitos Hero Defense 2.2 Fix.w3x
+11/3 19:29:03.570  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Fitos Hero Defense 2.2 Fix.w3x
+11/3 19:29:03.589  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Flamejant Hero Defense 3.73.w3x
+11/3 19:29:03.589  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Flamejant Hero Defense 3.73.w3x
+11/3 19:29:03.589  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/FOCS Another 10.0 A06.w3x
+11/3 19:29:03.589  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/FOCS Another 10.0 A06.w3x
+11/3 19:29:03.606  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Footmen_vs_Grunts 6.5.1.w3x
+11/3 19:29:03.606  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Footmen_vs_Grunts 6.5.1.w3x
+11/3 19:29:03.654  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Footmen_vs_Grunts_2 5.3.9.w3x
+11/3 19:29:03.654  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Footmen_vs_Grunts_2 5.3.9.w3x
+11/3 19:29:03.701  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Forest_Expansion_3.0.8.w3x
+11/3 19:29:03.701  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Forest_Expansion_3.0.8.w3x
+11/3 19:29:03.716  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Fresh Hero Defense 1.5D.w3m
+11/3 19:29:03.716  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Fresh Hero Defense 1.5D.w3m
+11/3 19:29:03.733  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Game of Thrones Battle of Winterfell LongNight 1.0 beta.w3m
+11/3 19:29:03.733  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Game of Thrones Battle of Winterfell LongNight 1.0 beta.w3m
+11/3 19:29:03.733  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Gandalfv50.w3m
+11/3 19:29:03.733  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Gandalfv50.w3m
+11/3 19:29:03.743  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Glory of the Horde V23.9L.w3x
+11/3 19:29:03.743  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Glory of the Horde V23.9L.w3x
+11/3 19:29:03.743  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Glory_of_the_Horde_CE 20.8.w3m
+11/3 19:29:03.743  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Glory_of_the_Horde_CE 20.8.w3m
+11/3 19:29:03.761  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Glory_of_the_Horde_CE 26.2.w3m
+11/3 19:29:03.761  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Glory_of_the_Horde_CE 26.2.w3m
+11/3 19:29:03.777  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/GoblinSurvival1.4fixed_rel0108.w3x
+11/3 19:29:03.777  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/GoblinSurvival1.4fixed_rel0108.w3x
+11/3 19:29:03.777  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Green Elimination Tournament v0.68a.w3x
+11/3 19:29:03.777  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Green Elimination Tournament v0.68a.w3x
+11/3 19:29:03.788  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Green_HappyNewYear_Nightmare_OG.w3x
+11/3 19:29:03.788  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Green_HappyNewYear_Nightmare_OG.w3x
+11/3 19:29:03.788  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Gui_Defense_20241125.w3x
+11/3 19:29:03.788  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Gui_Defense_20241125.w3x
+11/3 19:29:03.788  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Hellsteed Riders v1.01.w3x
+11/3 19:29:03.788  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Hellsteed Riders v1.01.w3x
+11/3 19:29:03.805  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Helm's Deep 6.2b.w3x
+11/3 19:29:03.805  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Helm's Deep 6.2b.w3x
+11/3 19:29:03.805  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/HERO PUSH LEGIT.w3x
+11/3 19:29:03.805  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/HERO PUSH LEGIT.w3x
+11/3 19:29:03.831  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Hero Strife TD v3.1.5.w3x
+11/3 19:29:03.831  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Hero Strife TD v3.1.5.w3x
+11/3 19:29:03.857  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Heroic Origins Galaxy TD v13.8G.w3x
+11/3 19:29:03.857  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Heroic Origins Galaxy TD v13.8G.w3x
+11/3 19:29:03.874  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Heroic Town VN v8.2.w3x
+11/3 19:29:03.874  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Heroic Town VN v8.2.w3x
+11/3 19:29:03.874  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Highspeed_TD_0.1Uc.w3m
+11/3 19:29:03.874  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Highspeed_TD_0.1Uc.w3m
+11/3 19:29:03.883  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/ICE DRAGON HUNT.w3x
+11/3 19:29:03.883  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/ICE DRAGON HUNT.w3x
+11/3 19:29:03.883  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/ice4speed_2.1.w3x
+11/3 19:29:03.883  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/ice4speed_2.1.w3x
+11/3 19:29:03.883  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/IC_sAI_0363_07_260224.w3x
+11/3 19:29:03.883  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/IC_sAI_0363_07_260224.w3x
+11/3 19:29:03.900  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Impossible Hero Defense 31.6.w3x
+11/3 19:29:03.900  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Impossible Hero Defense 31.6.w3x
+11/3 19:29:03.912  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Impossible.Bosses.v1.11.22.w3x
+11/3 19:29:03.912  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Impossible.Bosses.v1.11.22.w3x
+11/3 19:29:03.912  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Infection_attack_1.9c_ES.w3x
+11/3 19:29:03.912  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Infection_attack_1.9c_ES.w3x
+11/3 19:29:03.912  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Island_of_Death_Survival.w3x
+11/3 19:29:03.912  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Island_of_Death_Survival.w3x
+11/3 19:29:03.930  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/JAR v1.02f ENG.w3x
+11/3 19:29:03.930  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/JAR v1.02f ENG.w3x
+11/3 19:29:03.930  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/JAR v1.0b ENG.w3x
+11/3 19:29:03.930  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/JAR v1.0b ENG.w3x
+11/3 19:29:03.930  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/JungleTrolls_7.0.2 (2).w3x
+11/3 19:29:03.930  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/JungleTrolls_7.0.2 (2).w3x
+11/3 19:29:03.950  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Jurassic Park Survival EE v7.4a.w3x
+11/3 19:29:03.950  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Jurassic Park Survival EE v7.4a.w3x
+11/3 19:29:03.950  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Just Another Roguelike v0.98o ENG.w3x
+11/3 19:29:03.950  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Just Another Roguelike v0.98o ENG.w3x
+11/3 19:29:03.959  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kazmodan.w3m
+11/3 19:29:03.959  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kazmodan.w3m
+11/3 19:29:03.959  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/kdt.w3x
+11/3 19:29:03.959  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/kdt.w3x
+11/3 19:29:03.959  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Killing Floor Survival v6.05b.w3x
+11/3 19:29:03.959  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Killing Floor Survival v6.05b.w3x
+11/3 19:29:03.959  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Killing Floor Survival v6.20.w3x
+11/3 19:29:03.959  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Killing Floor Survival v6.20.w3x
+11/3 19:29:03.980  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kodo Tag Neos Crystal Wars.w3x
+11/3 19:29:03.980  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kodo Tag Neos Crystal Wars.w3x
+11/3 19:29:03.980  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kodo_Tag_Reforged_0.8Ux_Beta.w3x
+11/3 19:29:03.980  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kodo_Tag_Reforged_0.8Ux_Beta.w3x
+11/3 19:29:03.992  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kodo_Tag_Reforged_0.8Va.w3x
+11/3 19:29:03.992  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kodo_Tag_Reforged_0.8Va.w3x
+11/3 19:29:03.992  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kodo_Tag_Reforged_0.8Vb_Beta.w3x
+11/3 19:29:03.992  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kodo_Tag_Reforged_0.8Vb_Beta.w3x
+11/3 19:29:04.007  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kodo_Tag_Reforged_0.8Vb_Beta~1.w3x
+11/3 19:29:04.007  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kodo_Tag_Reforged_0.8Vb_Beta~1.w3x
+11/3 19:29:04.007  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kodo_Tag_Reforged_Test2.w3x
+11/3 19:29:04.007  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Kodo_Tag_Reforged_Test2.w3x
+11/3 19:29:04.023  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/LASC7.05.w3x
+11/3 19:29:04.023  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/LASC7.05.w3x
+11/3 19:29:04.045  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legendary Monsters 12.4.w3x
+11/3 19:29:04.045  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legendary Monsters 12.4.w3x
+11/3 19:29:04.045  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legendary Monsters 12.4~1.w3x
+11/3 19:29:04.045  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legendary Monsters 12.4~1.w3x
+11/3 19:29:04.053  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legion_TD_11.0d_TeamOZE (1).w3x
+11/3 19:29:04.053  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legion_TD_11.0d_TeamOZE (1).w3x
+11/3 19:29:04.053  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legion_TD_11.0d_TeamOZE.w3x
+11/3 19:29:04.053  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legion_TD_11.0d_TeamOZE.w3x
+11/3 19:29:04.075  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legion_TD_11.1c_TeamOZE (1).w3x
+11/3 19:29:04.075  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legion_TD_11.1c_TeamOZE (1).w3x
+11/3 19:29:04.086  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legion_TD_11.2c_TeamOZE.w3x
+11/3 19:29:04.086  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legion_TD_11.2c_TeamOZE.w3x
+11/3 19:29:04.086  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legion_TD_11.2_TeamOZE.w3x
+11/3 19:29:04.086  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legion_TD_11.2_TeamOZE.w3x
+11/3 19:29:04.110  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/legion_td_3.47i_hf1.w3x
+11/3 19:29:04.110  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/legion_td_3.47i_hf1.w3x
+11/3 19:29:04.120  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legion_TD_5.0_Team_OZE.w3x
+11/3 19:29:04.120  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Legion_TD_5.0_Team_OZE.w3x
+11/3 19:29:04.120  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/LittleFighter2_DevTest04022026.w3x
+11/3 19:29:04.120  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/LittleFighter2_DevTest04022026.w3x
+11/3 19:29:04.131  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Loac The Americas V2.1noplague.w3x
+11/3 19:29:04.131  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Loac The Americas V2.1noplague.w3x
+11/3 19:29:04.131  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Lordaeron Tactics 13.7a.w3x
+11/3 19:29:04.131  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Lordaeron Tactics 13.7a.w3x
+11/3 19:29:04.131  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Lotr_Blood_Tournament_6_6k_w3p.w3x
+11/3 19:29:04.131  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Lotr_Blood_Tournament_6_6k_w3p.w3x
+11/3 19:29:04.150  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Lumber TD 4.03.w3x
+11/3 19:29:04.150  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Lumber TD 4.03.w3x
+11/3 19:29:04.150  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Mafa TD First Defence! F.T.N.w3x
+11/3 19:29:04.150  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Mafa TD First Defence! F.T.N.w3x
+11/3 19:29:04.150  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Mansion Murderer 1.0.w3x
+11/3 19:29:04.150  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Mansion Murderer 1.0.w3x
+11/3 19:29:04.164  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Mapleoriginal[Victoria]2.01_eng_fix3.w3x
+11/3 19:29:04.164  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Mapleoriginal[Victoria]2.01_eng_fix3.w3x
+11/3 19:29:04.164  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/MAPS.w3x
+11/3 19:29:04.164  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/MAPS.w3x
+11/3 19:29:04.164  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Maze Escape IV [v1.3].w3m
+11/3 19:29:04.164  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Maze Escape IV [v1.3].w3m
+11/3 19:29:04.180  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/meandyou1.12g20-10-23.w3x
+11/3 19:29:04.180  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/meandyou1.12g20-10-23.w3x
+11/3 19:29:04.180  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/meandyou_survival_1.13d.w3x
+11/3 19:29:04.180  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/meandyou_survival_1.13d.w3x
+11/3 19:29:04.180  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Micro_Defense.w3x
+11/3 19:29:04.180  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Micro_Defense.w3x
+11/3 19:29:04.180  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Micro_Defense~1.w3x
+11/3 19:29:04.180  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Micro_Defense~1.w3x
+11/3 19:29:04.196  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Mini Circle TD 2024 v3.0.w3x
+11/3 19:29:04.196  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Mini Circle TD 2024 v3.0.w3x
+11/3 19:29:04.196  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Mirae Broken Translated Hacked Ego Raid Soloing RPG.w3x
+11/3 19:29:04.196  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Mirae Broken Translated Hacked Ego Raid Soloing RPG.w3x
+11/3 19:29:04.196  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/MonsterDefense_v0.5.3_prot.w3x
+11/3 19:29:04.196  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/MonsterDefense_v0.5.3_prot.w3x
+11/3 19:29:04.217  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/MonsterDefense_v0.5.5_prot.w3x
+11/3 19:29:04.217  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/MonsterDefense_v0.5.5_prot.w3x
+11/3 19:29:04.227  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/MonsterDefense_v0.5.6_prot.w3x
+11/3 19:29:04.227  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/MonsterDefense_v0.5.6_prot.w3x
+11/3 19:29:04.227  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Naruto Autobattle ENGv3c2.w3x
+11/3 19:29:04.227  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Naruto Autobattle ENGv3c2.w3x
+11/3 19:29:04.243  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/New vamp Fix2.3.w3x
+11/3 19:29:04.243  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/New vamp Fix2.3.w3x
+11/3 19:29:04.243  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/NRD_3.7F_cheatmode.w3x
+11/3 19:29:04.243  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/NRD_3.7F_cheatmode.w3x
+11/3 19:29:04.258  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/OrangeMushroomStory_3.6a_Reforged.w3x
+11/3 19:29:04.258  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/OrangeMushroomStory_3.6a_Reforged.w3x
+11/3 19:29:04.258  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Orc_Gladiators_1.73c.w3x
+11/3 19:29:04.258  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Orc_Gladiators_1.73c.w3x
+11/3 19:29:04.283  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Orc_Gladiators_1.77a.w3x
+11/3 19:29:04.283  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Orc_Gladiators_1.77a.w3x
+11/3 19:29:04.305  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/ORDR_S2_2.202[R].w3x
+11/3 19:29:04.305  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/ORDR_S2_2.202[R].w3x
+11/3 19:29:04.323  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/ORDR_S2_2.304[R].w3x
+11/3 19:29:04.323  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/ORDR_S2_2.304[R].w3x
+11/3 19:29:04.348  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/OriginZ 1.04.5e_w3pro.w3x
+11/3 19:29:04.348  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/OriginZ 1.04.5e_w3pro.w3x
+11/3 19:29:04.355  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Otaku Defense v1.0.5.w3x
+11/3 19:29:04.355  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Otaku Defense v1.0.5.w3x
+11/3 19:29:04.355  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Otaku Defense v2.2.5.w3x
+11/3 19:29:04.355  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Otaku Defense v2.2.5.w3x
+11/3 19:29:04.365  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/OZSurvChaosRefV1.54_test10.w3x
+11/3 19:29:04.365  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/OZSurvChaosRefV1.54_test10.w3x
+11/3 19:29:04.365  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/PaladinTD_v0_372.w3x
+11/3 19:29:04.365  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/PaladinTD_v0_372.w3x
+11/3 19:29:04.365  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Panda Bosses HCv7.6.w3x
+11/3 19:29:04.365  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Panda Bosses HCv7.6.w3x
+11/3 19:29:04.397  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/PestInvasion2628 Pro.w3x
+11/3 19:29:04.397  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/PestInvasion2628 Pro.w3x
+11/3 19:29:04.397  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/PlantFarm_0.53.w3x
+11/3 19:29:04.397  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/PlantFarm_0.53.w3x
+11/3 19:29:04.397  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/PokemonGreenTDv4.44PROT.w3x
+11/3 19:29:04.397  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/PokemonGreenTDv4.44PROT.w3x
+11/3 19:29:04.416  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/PokemonGreenTDv5.00PROT.w3x
+11/3 19:29:04.416  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/PokemonGreenTDv5.00PROT.w3x
+11/3 19:29:04.416  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/PokemonWorldSilverProtected1.44.w3m
+11/3 19:29:04.416  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/PokemonWorldSilverProtected1.44.w3m
+11/3 19:29:04.433  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Portal Invasion v2.4e_host.w3x
+11/3 19:29:04.433  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Portal Invasion v2.4e_host.w3x
+11/3 19:29:04.433  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/PRIDE RPG H5 F6.w3m
+11/3 19:29:04.433  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/PRIDE RPG H5 F6.w3m
+11/3 19:29:04.443  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Prisonbreak 2 v04 p.w3x
+11/3 19:29:04.443  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Prisonbreak 2 v04 p.w3x
+11/3 19:29:04.443  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/PROTECTHEHOUSE_JANK.w3x
+11/3 19:29:04.443  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/PROTECTHEHOUSE_JANK.w3x
+11/3 19:29:04.443  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Pudge Wars v2.03df edition d2.w3x
+11/3 19:29:04.443  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Pudge Wars v2.03df edition d2.w3x
+11/3 19:29:04.443  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/PyramidEscapeV2020S1M.w3x
+11/3 19:29:04.443  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/PyramidEscapeV2020S1M.w3x
+11/3 19:29:04.461  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/PyramidEscapeV4_7.w3x
+11/3 19:29:04.461  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/PyramidEscapeV4_7.w3x
+11/3 19:29:04.461  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Random Farm TD 0.60 Beta.w3x
+11/3 19:29:04.461  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Random Farm TD 0.60 Beta.w3x
+11/3 19:29:04.461  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Random Farm TD 0.60 Beta~1.w3x
+11/3 19:29:04.461  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Random Farm TD 0.60 Beta~1.w3x
+11/3 19:29:04.461  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/RankSurvivalA4.35.w3x
+11/3 19:29:04.461  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/RankSurvivalA4.35.w3x
+11/3 19:29:04.478  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Ring Defence 8.0 Reforged (배포).w3x
+11/3 19:29:04.478  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Ring Defence 8.0 Reforged (배포).w3x
+11/3 19:29:04.478  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Ring Defence 9.1a (배포).w3x
+11/3 19:29:04.478  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Ring Defence 9.1a (배포).w3x
+11/3 19:29:04.478  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Ring Defence 9.2f (배포).w3x
+11/3 19:29:04.478  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Ring Defence 9.2f (배포).w3x
+11/3 19:29:04.491  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Ring Defence 9.2h (배포).w3x
+11/3 19:29:04.491  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Ring Defence 9.2h (배포).w3x
+11/3 19:29:04.491  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Ring Defence 9.3d (배포).w3x
+11/3 19:29:04.491  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Ring Defence 9.3d (배포).w3x
+11/3 19:29:04.491  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/RKR_Remastered_1.3.5.w3x
+11/3 19:29:04.491  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/RKR_Remastered_1.3.5.w3x
+11/3 19:29:04.505  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Roguecraft v85c.w3x
+11/3 19:29:04.505  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Roguecraft v85c.w3x
+11/3 19:29:04.505  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Roguecraft v90d.w3x
+11/3 19:29:04.505  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Roguecraft v90d.w3x
+11/3 19:29:04.532  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Roguecraft.w3x
+11/3 19:29:04.532  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Roguecraft.w3x
+11/3 19:29:04.545  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Roguelike_18_2.w3x
+11/3 19:29:04.545  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Roguelike_18_2.w3x
+11/3 19:29:04.545  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/s2005td_special2각성.w3x
+11/3 19:29:04.545  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/s2005td_special2각성.w3x
+11/3 19:29:04.557  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/sambeta9.7b-fix5.w3x
+11/3 19:29:04.557  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/sambeta9.7b-fix5.w3x
+11/3 19:29:04.557  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Amazonia.w3x
+11/3 19:29:04.557  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Amazonia.w3x
+11/3 19:29:04.571  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Amazonia_S2.w3x
+11/3 19:29:04.571  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Amazonia_S2.w3x
+11/3 19:29:04.571  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)AutumnLeaves.w3x
+11/3 19:29:04.571  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)AutumnLeaves.w3x
+11/3 19:29:04.571  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)AutumnLeaves_S2_v2.0.w3x
+11/3 19:29:04.571  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)AutumnLeaves_S2_v2.0.w3x
+11/3 19:29:04.585  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)ConcealedHill.w3x
+11/3 19:29:04.585  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)ConcealedHill.w3x
+11/3 19:29:04.585  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)ConcealedHill_S2.w3x
+11/3 19:29:04.585  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)ConcealedHill_S2.w3x
+11/3 19:29:04.585  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)EchoIsles.w3x
+11/3 19:29:04.585  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)EchoIsles.w3x
+11/3 19:29:04.585  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)EchoIsles_S2_v2.2.w3x
+11/3 19:29:04.585  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)EchoIsles_S2_v2.2.w3x
+11/3 19:29:04.600  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Eversong_S2_v1.1.w3x
+11/3 19:29:04.600  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Eversong_S2_v1.1.w3x
+11/3 19:29:04.600  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Hammerfall_S3.w3x
+11/3 19:29:04.600  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Hammerfall_S3.w3x
+11/3 19:29:04.600  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)LastRefuge.w3x
+11/3 19:29:04.600  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)LastRefuge.w3x
+11/3 19:29:04.600  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)LastRefuge_S2_v1.5.w3x
+11/3 19:29:04.600  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)LastRefuge_S2_v1.5.w3x
+11/3 19:29:04.615  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)NorthernIsles.w3x
+11/3 19:29:04.615  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)NorthernIsles.w3x
+11/3 19:29:04.615  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)NorthernIsles_S2.w3x
+11/3 19:29:04.615  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)NorthernIsles_S2.w3x
+11/3 19:29:04.615  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)SecretValley_S2_v2.0.w3x
+11/3 19:29:04.615  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)SecretValley_S2_v2.0.w3x
+11/3 19:29:04.615  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)ShallowGrave_S2_v1.5.w3x
+11/3 19:29:04.615  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)ShallowGrave_S2_v1.5.w3x
+11/3 19:29:04.615  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Springtime_S2_v1.2.w3x
+11/3 19:29:04.615  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Springtime_S2_v1.2.w3x
+11/3 19:29:04.633  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)SwampedTemple.w3x
+11/3 19:29:04.633  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)SwampedTemple.w3x
+11/3 19:29:04.633  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)TerenasStand_LV.w3x
+11/3 19:29:04.633  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)TerenasStand_LV.w3x
+11/3 19:29:04.633  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Tidehunters.w3x
+11/3 19:29:04.633  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Tidehunters.w3x
+11/3 19:29:04.633  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Tidehunters_S2_v1.2.w3x
+11/3 19:29:04.633  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)Tidehunters_S2_v1.2.w3x
+11/3 19:29:04.647  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)Avalanche_LV.w3x
+11/3 19:29:04.647  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)Avalanche_LV.w3x
+11/3 19:29:04.647  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)CentaurGrove.w3x
+11/3 19:29:04.647  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)CentaurGrove.w3x
+11/3 19:29:04.647  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)Deathrose.w3x
+11/3 19:29:04.647  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)Deathrose.w3x
+11/3 19:29:04.647  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)DejaVu_S2_v1.5.w3x
+11/3 19:29:04.647  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)DejaVu_S2_v1.5.w3x
+11/3 19:29:04.663  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)FountainOfManipulation.w3x
+11/3 19:29:04.663  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)FountainOfManipulation.w3x
+11/3 19:29:04.663  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)FurbolgMountain.w3x
+11/3 19:29:04.663  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)FurbolgMountain.w3x
+11/3 19:29:04.663  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)GreenvilleWoods.w3x
+11/3 19:29:04.663  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)GreenvilleWoods.w3x
+11/3 19:29:04.663  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)HillsbradCreek.w3x
+11/3 19:29:04.663  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)HillsbradCreek.w3x
+11/3 19:29:04.678  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)HillsbradCreek_S2.w3x
+11/3 19:29:04.678  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)HillsbradCreek_S2.w3x
+11/3 19:29:04.678  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)KingAndCountry_S2_v1.3.w3x
+11/3 19:29:04.678  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)KingAndCountry_S2_v1.3.w3x
+11/3 19:29:04.678  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)LostTemple_LV.w3x
+11/3 19:29:04.678  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)LostTemple_LV.w3x
+11/3 19:29:04.678  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)LostTemple_S2.w3x
+11/3 19:29:04.678  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)LostTemple_S2.w3x
+11/3 19:29:04.695  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)PhantomGrove_S2_v2.0.w3x
+11/3 19:29:04.695  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)PhantomGrove_S2_v2.0.w3x
+11/3 19:29:04.695  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)RustyCreek_S2_v1.3.w3x
+11/3 19:29:04.695  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)RustyCreek_S2_v1.3.w3x
+11/3 19:29:04.695  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)ShatteredExile_S2_v2.4.w3x
+11/3 19:29:04.695  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)ShatteredExile_S2_v2.4.w3x
+11/3 19:29:08.090  [CLoginCallbacks] LoginDoorClose called
+11/3 19:29:08.304  Activating WebUI
+11/3 19:29:08.304  Activating WebUI
+11/3 19:29:10.447  Activating WebUI
+11/3 19:29:11.037  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(6)GnollWood_S2.w3x
+11/3 19:29:11.037  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(6)GnollWood_S2.w3x
+11/3 19:29:11.037  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(6)UpperKingdom.w3x
+11/3 19:29:11.037  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(6)UpperKingdom.w3x
+11/3 19:29:11.057  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(6)StranglethornVale.w3x
+11/3 19:29:11.057  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(6)StranglethornVale.w3x
+11/3 19:29:11.057  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(6)Typhoon.w3x
+11/3 19:29:11.057  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(6)Typhoon.w3x
+11/3 19:29:11.057  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)LastRefuge_S2_v1.5.w3x
+11/3 19:29:11.057  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)LastRefuge_S2_v1.5.w3x
+11/3 19:29:11.071  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)LostTemple_S2.w3x
+11/3 19:29:11.071  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)LostTemple_S2.w3x
+11/3 19:29:11.071  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)ConcealedHill_S2.w3x
+11/3 19:29:11.071  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)ConcealedHill_S2.w3x
+11/3 19:29:11.084  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)TwistedMeadows_S2_v1.1.w3x
+11/3 19:29:11.084  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)TwistedMeadows_S2_v1.1.w3x
+11/3 19:29:11.084  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)PhantomGrove_S2_v2.0.w3x
+11/3 19:29:11.084  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)PhantomGrove_S2_v2.0.w3x
+11/3 19:29:11.099  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)TidewaterGlades_S2_v1.1.w3x
+11/3 19:29:11.099  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(4)TidewaterGlades_S2_v1.1.w3x
+11/3 19:29:11.099  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)NorthernIsles_S2.w3x
+11/3 19:29:11.099  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)NorthernIsles_S2.w3x
+11/3 19:29:11.099  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)TerenasStand_LV.w3x
+11/3 19:29:11.099  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season1/(2)TerenasStand_LV.w3x
+11/3 19:29:11.333  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)Deadlock_LV.w3x
+11/3 19:29:11.333  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)Deadlock_LV.w3x
+11/3 19:29:11.340  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)Battleground_LV.w3x
+11/3 19:29:11.340  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)Battleground_LV.w3x
+11/3 19:29:11.340  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)FullScaleAssault.w3x
+11/3 19:29:11.340  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)FullScaleAssault.w3x
+11/3 19:29:11.355  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)TwilightRuins_LV.w3x
+11/3 19:29:11.355  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)TwilightRuins_LV.w3x
+11/3 19:29:11.355  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)EkrezemsMaze_S2_v1.1.w3x
+11/3 19:29:11.355  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)EkrezemsMaze_S2_v1.1.w3x
+11/3 19:29:11.378  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)Monopoly_S2_v1.5.w3x
+11/3 19:29:11.378  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)Monopoly_S2_v1.5.w3x
+11/3 19:29:11.387  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)PaintedWorld_S2.w3x
+11/3 19:29:11.387  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)PaintedWorld_S2.w3x
+11/3 19:29:11.397  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)MarketSquare.w3x
+11/3 19:29:11.397  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)MarketSquare.w3x
+11/3 19:29:11.397  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)Feralas_S2.w3x
+11/3 19:29:11.397  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)Feralas_S2.w3x
+11/3 19:29:11.413  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)RoyalGardens_S2_v1.2.w3x
+11/3 19:29:11.413  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)RoyalGardens_S2_v1.2.w3x
+11/3 19:29:11.413  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)Sanctuary_LV_S2.w3x
+11/3 19:29:11.413  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)Sanctuary_LV_S2.w3x
+11/3 19:29:11.433  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)Northshire_S2.w3x
+11/3 19:29:11.433  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Season9/(8)Northshire_S2.w3x
+11/3 19:29:17.708  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Download/Element TD 4.3e_prot.w3x
+11/3 19:29:17.708  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Download/Element TD 4.3e_prot.w3x
+11/3 19:29:19.176  Opening map - Maps/(10)dustwallowkeys.w3m
+11/3 19:29:19.176  Opening mod - Maps/(10)dustwallowkeys.w3m
+11/3 19:29:19.181  Opening map - Maps/(12)divideandconquer.w3m
+11/3 19:29:19.181  Opening mod - Maps/(12)divideandconquer.w3m
+11/3 19:29:19.181  Opening map - Maps/(12)icecrown.w3m
+11/3 19:29:19.181  Opening mod - Maps/(12)icecrown.w3m
+11/3 19:29:19.181  Opening map - Maps/(2)a_starter_map_losttemple_lv.w3x
+11/3 19:29:19.181  Opening mod - Maps/(2)a_starter_map_losttemple_lv.w3x
+11/3 19:29:19.194  Opening map - Maps/(2)bootybay.w3m
+11/3 19:29:19.194  Opening mod - Maps/(2)bootybay.w3m
+11/3 19:29:19.194  Opening map - Maps/(2)harrow.w3m
+11/3 19:29:19.194  Opening mod - Maps/(2)harrow.w3m
+11/3 19:29:19.194  Opening map - Maps/(2)hillsofglory.w3m
+11/3 19:29:19.194  Opening mod - Maps/(2)hillsofglory.w3m
+11/3 19:29:19.194  Opening map - Maps/(2)ogremound.w3m
+11/3 19:29:19.194  Opening mod - Maps/(2)ogremound.w3m
+11/3 19:29:19.194  Opening map - Maps/(2)plunderisle.w3m
+11/3 19:29:19.194  Opening mod - Maps/(2)plunderisle.w3m
+11/3 19:29:19.194  Opening map - Maps/(3)forestwalk.w3m
+11/3 19:29:19.194  Opening mod - Maps/(3)forestwalk.w3m
+11/3 19:29:19.194  Opening map - Maps/(3)isleofdread.w3m
+11/3 19:29:19.194  Opening mod - Maps/(3)isleofdread.w3m
+11/3 19:29:19.209  Opening map - Maps/(3)nighthaven.w3m
+11/3 19:29:19.209  Opening mod - Maps/(3)nighthaven.w3m
+11/3 19:29:19.209  Opening map - Maps/(4)adrenaline.w3m
+11/3 19:29:19.209  Opening mod - Maps/(4)adrenaline.w3m
+11/3 19:29:19.209  Opening map - Maps/(4)borderlands.w3m
+11/3 19:29:19.209  Opening mod - Maps/(4)borderlands.w3m
+11/3 19:29:19.209  Opening map - Maps/(4)deadlock.w3m
+11/3 19:29:19.209  Opening mod - Maps/(4)deadlock.w3m
+11/3 19:29:19.209  Opening map - Maps/(4)deadwaterdrop.w3m
+11/3 19:29:19.209  Opening mod - Maps/(4)deadwaterdrop.w3m
+11/3 19:29:19.209  Opening map - Maps/(4)dragonmountain.w3m
+11/3 19:29:19.209  Opening mod - Maps/(4)dragonmountain.w3m
+11/3 19:29:19.209  Opening map - Maps/(4)duskwood.w3m
+11/3 19:29:19.209  Opening mod - Maps/(4)duskwood.w3m
+11/3 19:29:19.225  Opening map - Maps/(4)frostsabre.w3m
+11/3 19:29:19.225  Opening mod - Maps/(4)frostsabre.w3m
+11/3 19:29:19.225  Opening map - Maps/(4)harvestmoon.w3m
+11/3 19:29:19.225  Opening mod - Maps/(4)harvestmoon.w3m
+11/3 19:29:19.225  Opening map - Maps/(4)hearttoheart.w3m
+11/3 19:29:19.225  Opening mod - Maps/(4)hearttoheart.w3m
+11/3 19:29:19.225  Opening map - Maps/(4)legends.w3m
+11/3 19:29:19.225  Opening mod - Maps/(4)legends.w3m
+11/3 19:29:19.225  Opening map - Maps/(4)losttemple.w3m
+11/3 19:29:19.225  Opening mod - Maps/(4)losttemple.w3m
+11/3 19:29:19.225  Opening map - Maps/(4)mysticisles.w3m
+11/3 19:29:19.225  Opening mod - Maps/(4)mysticisles.w3m
+11/3 19:29:19.242  Opening map - Maps/(4)tranquilpaths.w3m
+11/3 19:29:19.242  Opening mod - Maps/(4)tranquilpaths.w3m
+11/3 19:29:19.242  Opening map - Maps/(5)theglaive.w3m
+11/3 19:29:19.242  Opening mod - Maps/(5)theglaive.w3m
+11/3 19:29:19.242  Opening map - Maps/(6)darkforest.w3m
+11/3 19:29:19.242  Opening mod - Maps/(6)darkforest.w3m
+11/3 19:29:19.242  Opening map - Maps/(6)dragonfire.w3m
+11/3 19:29:19.242  Opening mod - Maps/(6)dragonfire.w3m
+11/3 19:29:19.242  Opening map - Maps/(6)drywatergulch.w3m
+11/3 19:29:19.242  Opening mod - Maps/(6)drywatergulch.w3m
+11/3 19:29:19.259  Opening map - Maps/(6)gnollwood.w3m
+11/3 19:29:19.259  Opening mod - Maps/(6)gnollwood.w3m
+11/3 19:29:19.259  Opening map - Maps/(6)moonglade.w3m
+11/3 19:29:19.259  Opening mod - Maps/(6)moonglade.w3m
+11/3 19:29:19.259  Opening map - Maps/(6)scorchedbasin.w3m
+11/3 19:29:19.259  Opening mod - Maps/(6)scorchedbasin.w3m
+11/3 19:29:19.259  Opening map - Maps/(6)stromguarde.w3m
+11/3 19:29:19.259  Opening mod - Maps/(6)stromguarde.w3m
+11/3 19:29:19.259  Opening map - Maps/(6)swampofsorrows.w3m
+11/3 19:29:19.259  Opening mod - Maps/(6)swampofsorrows.w3m
+11/3 19:29:19.273  Opening map - Maps/(6)timbermawhold.w3m
+11/3 19:29:19.273  Opening mod - Maps/(6)timbermawhold.w3m
+11/3 19:29:19.273  Opening map - Maps/(8)battleground.w3m
+11/3 19:29:19.273  Opening mod - Maps/(8)battleground.w3m
+11/3 19:29:19.273  Opening map - Maps/(8)blastedlands.w3m
+11/3 19:29:19.273  Opening mod - Maps/(8)blastedlands.w3m
+11/3 19:29:19.273  Opening map - Maps/(8)bloodvenomfalls.w3m
+11/3 19:29:19.273  Opening mod - Maps/(8)bloodvenomfalls.w3m
+11/3 19:29:19.273  Opening map - Maps/(8)gardenofwar.w3m
+11/3 19:29:19.273  Opening mod - Maps/(8)gardenofwar.w3m
+11/3 19:29:19.287  Opening map - Maps/(8)golemsinthemist.w3m
+11/3 19:29:19.287  Opening mod - Maps/(8)golemsinthemist.w3m
+11/3 19:29:19.287  Opening map - Maps/(8)petrifiedforest.w3m
+11/3 19:29:19.287  Opening mod - Maps/(8)petrifiedforest.w3m
+11/3 19:29:19.287  Opening map - Maps/(8)plaguelands.w3m
+11/3 19:29:19.287  Opening mod - Maps/(8)plaguelands.w3m
+11/3 19:29:19.287  Opening map - Maps/(8)plainsofsnow.w3m
+11/3 19:29:19.287  Opening mod - Maps/(8)plainsofsnow.w3m
+11/3 19:29:19.287  Opening map - Maps/(8)richmansgarden.w3m
+11/3 19:29:19.287  Opening mod - Maps/(8)richmansgarden.w3m
+11/3 19:29:19.304  Opening map - Maps/(8)thecrucible.w3m
+11/3 19:29:19.304  Opening mod - Maps/(8)thecrucible.w3m
+11/3 19:29:19.304  Opening map - Maps/(9)riverrun.w3m
+11/3 19:29:19.304  Opening mod - Maps/(9)riverrun.w3m
+11/3 19:29:19.336  Opening map - Maps/(2)a_starter_map_losttemple_lv.w3x
+11/3 19:29:19.336  Opening mod - Maps/(2)a_starter_map_losttemple_lv.w3x
+11/3 19:29:26.215  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/7Archmages v.1.45.w3x
+11/3 19:29:26.215  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/7Archmages v.1.45.w3x
+11/3 19:29:26.215  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/8BitRaid_8.0xReforgedEnglish1.0.w3x
+11/3 19:29:26.215  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/8BitRaid_8.0xReforgedEnglish1.0.w3x
+11/3 19:29:26.272  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/8BitRaid_8.4vReforgedEnglish1.0.w3x
+11/3 19:29:26.272  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/8BitRaid_8.4vReforgedEnglish1.0.w3x
+11/3 19:29:26.318  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Archer Survival v2.7.w3x
+11/3 19:29:26.318  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Archer Survival v2.7.w3x
+11/3 19:29:26.318  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Archer Survival v2.73.w3x
+11/3 19:29:26.318  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Archer Survival v2.73.w3x
+11/3 19:29:26.340  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Bayus TD Best Cafe Adition 1.0.w3x
+11/3 19:29:26.340  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Bayus TD Best Cafe Adition 1.0.w3x
+11/3 19:29:26.359  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Boss Battle 1.10.1.w3x
+11/3 19:29:26.359  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Boss Battle 1.10.1.w3x
+11/3 19:29:26.402  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Boss Battle 1.7.4T.w3x
+11/3 19:29:26.402  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Boss Battle 1.7.4T.w3x
+11/3 19:29:26.444  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/BurbenogTDv4.0.w3x
+11/3 19:29:26.444  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/BurbenogTDv4.0.w3x
+11/3 19:29:26.444  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Canned Bread v115 (3).w3x
+11/3 19:29:26.444  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Canned Bread v115 (3).w3x
+11/3 19:29:26.469  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Caterparty 2024 v1.73.w3x
+11/3 19:29:26.469  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Caterparty 2024 v1.73.w3x
+11/3 19:29:26.545  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Caterparty v17.5 TFT.w3x
+11/3 19:29:26.545  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Caterparty v17.5 TFT.w3x
+11/3 19:29:26.570  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Darkest_Dungeon_RF1.3.7Final.w3x
+11/3 19:29:26.570  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Darkest_Dungeon_RF1.3.7Final.w3x
+11/3 19:29:26.683  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Descend v1.2.6.w3x
+11/3 19:29:26.683  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Descend v1.2.6.w3x
+11/3 19:29:26.726  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Descend v1.3.2.w3x
+11/3 19:29:26.726  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Descend v1.3.2.w3x
+11/3 19:29:26.772  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Descend v1.4.1b.w3x
+11/3 19:29:26.772  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Descend v1.4.1b.w3x
+11/3 19:29:26.823  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Descend v1.4.2.w3x
+11/3 19:29:26.823  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Descend v1.4.2.w3x
+11/3 19:29:26.876  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Dodge Baby Dodge [v1.9].w3x
+11/3 19:29:26.876  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Dodge Baby Dodge [v1.9].w3x
+11/3 19:29:26.890  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Dragon Nest TD v1.82.w3x
+11/3 19:29:26.890  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Dragon Nest TD v1.82.w3x
+11/3 19:29:26.905  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Dwarf_Smash_V2.1.w3x
+11/3 19:29:26.905  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Dwarf_Smash_V2.1.w3x
+11/3 19:29:26.905  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Element TD 9.4.w3x
+11/3 19:29:26.905  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Element TD 9.4.w3x
+11/3 19:29:26.918  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Fitos Hero Defense 2.2b.w3x
+11/3 19:29:26.918  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Fitos Hero Defense 2.2b.w3x
+11/3 19:29:26.942  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Gauntlet Survival.w3x
+11/3 19:29:26.942  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Gauntlet Survival.w3x
+11/3 19:29:26.956  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/HHFv3.38I3.w3x
+11/3 19:29:26.956  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/HHFv3.38I3.w3x
+11/3 19:29:26.961  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Island_of_Death_Survival.w3x
+11/3 19:29:26.961  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Island_of_Death_Survival.w3x
+11/3 19:29:26.961  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Just Another Roguelike v0.98o ENG.w3x
+11/3 19:29:26.961  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Just Another Roguelike v0.98o ENG.w3x
+11/3 19:29:26.990  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Kodo Tag XTreme 11.10.w3x
+11/3 19:29:26.990  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Kodo Tag XTreme 11.10.w3x
+11/3 19:29:26.998  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/LittleFighter2_DevTest04022026.w3x
+11/3 19:29:26.998  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/LittleFighter2_DevTest04022026.w3x
+11/3 19:29:27.018  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/meandyou_survival_1.10t_EN.w3x
+11/3 19:29:27.018  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/meandyou_survival_1.10t_EN.w3x
+11/3 19:29:27.048  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/MonsterDefense_v0.5.3_prot.w3x
+11/3 19:29:27.048  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/MonsterDefense_v0.5.3_prot.w3x
+11/3 19:29:27.068  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/OMS 72 rusfix15.w3x
+11/3 19:29:27.068  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/OMS 72 rusfix15.w3x
+11/3 19:29:27.090  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Orc_Gladiators_1.69f.w3x
+11/3 19:29:27.090  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Orc_Gladiators_1.69f.w3x
+11/3 19:29:27.131  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/PaladinTD_v0_372.w3x
+11/3 19:29:27.131  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/PaladinTD_v0_372.w3x
+11/3 19:29:27.131  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Pig Farm Survival 1.05.w3x
+11/3 19:29:27.131  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Pig Farm Survival 1.05.w3x
+11/3 19:29:27.179  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/pModifiedZombieRisingEA1.62v0.9.w3x
+11/3 19:29:27.179  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/pModifiedZombieRisingEA1.62v0.9.w3x
+11/3 19:29:27.197  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Protect The House.w3m
+11/3 19:29:27.197  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Protect The House.w3m
+11/3 19:29:27.197  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/PyramidEscapeV2019.w3x
+11/3 19:29:27.197  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/PyramidEscapeV2019.w3x
+11/3 19:29:27.212  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/PyroTD0.31c.w3x
+11/3 19:29:27.212  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/PyroTD0.31c.w3x
+11/3 19:29:27.212  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Random Unit v8.0b.w3x
+11/3 19:29:27.212  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Random Unit v8.0b.w3x
+11/3 19:29:27.233  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Random Unit v8.5.9v.w3x
+11/3 19:29:27.233  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Random Unit v8.5.9v.w3x
+11/3 19:29:27.245  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Roguecraft v90g.w3x
+11/3 19:29:27.245  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Roguecraft v90g.w3x
+11/3 19:29:27.335  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Roguelike Ultimate (Prot).w3x
+11/3 19:29:27.335  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Roguelike Ultimate (Prot).w3x
+11/3 19:29:27.335  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Roguelike_18_2.w3x
+11/3 19:29:27.335  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Roguelike_18_2.w3x
+11/3 19:29:27.352  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Run Kitty Run [f0lk] 26.0c.w3x
+11/3 19:29:27.352  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Run Kitty Run [f0lk] 26.0c.w3x
+11/3 19:29:27.352  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Run_Kitty_Run_Team_Tournament_0.83.w3x
+11/3 19:29:27.352  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Run_Kitty_Run_Team_Tournament_0.83.w3x
+11/3 19:29:27.372  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/ShootingGay_0.6_english.w3x
+11/3 19:29:27.372  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/ShootingGay_0.6_english.w3x
+11/3 19:29:27.381  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Spellcraft Open Remastered 7.9.w3x
+11/3 19:29:27.381  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Spellcraft Open Remastered 7.9.w3x
+11/3 19:29:27.409  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/SplitterTDv3.20b.w3x
+11/3 19:29:27.409  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/SplitterTDv3.20b.w3x
+11/3 19:29:27.413  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Sprout TD 2.2a.w3x
+11/3 19:29:27.413  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Sprout TD 2.2a.w3x
+11/3 19:29:27.413  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Sunken City v2.4.8f.w3x
+11/3 19:29:27.413  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Sunken City v2.4.8f.w3x
+11/3 19:29:27.472  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Test of Balance 1.5.w3x
+11/3 19:29:27.472  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Test of Balance 1.5.w3x
+11/3 19:29:27.539  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Test of Balance v1.29 - 4p.w3x
+11/3 19:29:27.539  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Test of Balance v1.29 - 4p.w3x
+11/3 19:29:27.607  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/TheTrainGameBETA.w3x
+11/3 19:29:27.607  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/TheTrainGameBETA.w3x
+11/3 19:29:27.607  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/TowerSurvivorsv1.69.w3x
+11/3 19:29:27.607  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/TowerSurvivorsv1.69.w3x
+11/3 19:29:27.630  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Tree_Tag_2020_Edition_v1.96_M01.w3x
+11/3 19:29:27.630  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Tree_Tag_2020_Edition_v1.96_M01.w3x
+11/3 19:29:27.648  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/UlfRoguelike_v0.7.7.w3x
+11/3 19:29:27.648  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/UlfRoguelike_v0.7.7.w3x
+11/3 19:29:27.668  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/WarChasers-Nightmare-v28.2LOCKED2.w3x
+11/3 19:29:27.668  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/WarChasers-Nightmare-v28.2LOCKED2.w3x
+11/3 19:29:27.691  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/YouTD_v1.10c_p2.w3x
+11/3 19:29:27.691  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/YouTD_v1.10c_p2.w3x
+11/3 19:29:27.697  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/ZHS v0.74_w3p.w3x
+11/3 19:29:27.697  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/ZHS v0.74_w3p.w3x
+11/3 19:29:27.752  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Zombie Rising 1.96_w3p.w3x
+11/3 19:29:27.752  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Zombie Rising 1.96_w3p.w3x
+11/3 19:29:27.806  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Zombie_Defense_0.23p_w3p.w3x
+11/3 19:29:27.806  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Zombie_Defense_0.23p_w3p.w3x
+11/3 19:29:27.830  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/ZwuckeL_TD_16.63.w3x
+11/3 19:29:27.830  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/ZwuckeL_TD_16.63.w3x
+11/3 19:29:27.860  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Sunken City v2.4.8f.w3x
+11/3 19:29:27.860  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/Sunken City v2.4.8f.w3x
+11/3 19:29:32.412  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/TheTrainGameBETA.w3x
+11/3 19:29:32.412  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/TheTrainGameBETA.w3x
+11/3 19:30:01.171  NetProviderBNET::PostDistFileComplete()
+11/3 19:31:43.618  Opening map - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/TheTrainGameBETA.w3x
+11/3 19:31:43.618  Opening mod - C:/Users/gus/Documents/Warcraft III/Maps/Favorites/TheTrainGameBETA.w3x
+11/3 19:32:19.744  Played C:/Users/gus/Documents/Warcraft III/Maps/Favorites/TheTrainGameBETA.w3x
+
+11/3 19:32:19.744  Difficulty 
+11/3 19:32:19.744  Normal
+
+11/3 19:32:19.744  GameSpeed 
+11/3 19:32:19.744  Fast
+
+11/3 19:32:19.744  Placement 
+11/3 19:32:19.744   Teams Together
+
+11/3 19:32:19.744  CanChangeAlliances      false
+
+11/3 19:32:19.744  CanChangeGameSpeed      true
+
+11/3 19:32:19.744  CanResourceTrade        true
+
+11/3 19:32:19.744  ResourceTradeAlliesOnly true
+
+11/3 19:32:19.744  UseFixedRandomSeed      false
+
+11/3 19:32:19.744  Player  0 gustebeast#1889   	Race Human	StartLoc  4
+
+11/3 19:32:19.744  Player  1 Jeffdude#11843    	Race Human	StartLoc  3
+
+11/3 19:32:19.744  Player  2 Azurae#2125       	Race Human	StartLoc  2
+
+11/3 19:32:19.744  Player  3 Redrot#1648       	Race Human	StartLoc  0
+
+11/3 19:32:19.744  Player  4 <Unused>          	Race Orc	StartLoc -1
+
+11/3 19:32:19.744  Player  5 <Unused>          	Race Orc	StartLoc -1
+
+11/3 19:32:19.744  Player  6 <Unused>          	Race Orc	StartLoc -1
+
+11/3 19:32:19.744  Player  7 <Unused>          	Race Orc	StartLoc -1
+
+11/3 19:32:19.744  Player  8 <Unused>          	Race NightElf	StartLoc -1
+
+11/3 19:32:19.744  Player  9 <Unused>          	Race Human	StartLoc -1
+
+11/3 19:32:19.744  Player 10 <Unused>          	Race Orc	StartLoc -1
+
+11/3 19:32:19.744  Player 11 <Unused>          	Race Undead	StartLoc -1
+
+11/3 19:32:19.744  Player 12 <Unused>          	Race Human	StartLoc -1
+
+11/3 19:32:19.744  Player 13 <Unused>          	Race Orc	StartLoc -1
+
+11/3 19:32:19.744  Player 14 <Unused>          	Race Undead	StartLoc -1
+
+11/3 19:32:19.744  Player 15 <Unused>          	Race Undead	StartLoc -1
+
+11/3 19:32:19.744  Player 16 <Unused>          	Race Orc	StartLoc -1
+
+11/3 19:32:19.744  Player 17 <Unused>          	Race Undead	StartLoc -1
+
+11/3 19:32:19.744  Player 18 <Unused>          	Race Undead	StartLoc -1
+
+11/3 19:32:19.744  Player 19 <Unused>          	Race Undead	StartLoc -1
+
+11/3 19:32:19.744  Player 20 Player 21         	Race Human	StartLoc  6
+
+11/3 19:32:19.744  Player 21 Player 22         	Race Human	StartLoc  1
+
+11/3 19:32:19.744  Player 22 Player 23         	Race Human	StartLoc  5
+
+11/3 19:32:19.744  Player 23 <Unused>          	Race Undead	StartLoc -1
+
+11/3 19:32:19.744  NGDP Diagnostic Log:
+11/3 19:32:19.744  2026-11-03T19:29:00 {80ac} [INFO] - NGDP initialization - (archive: true, cache: false, Async: true)
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 23.212.62.89:443 for server https://level3.ssl.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 23.212.62.84:443 for server https://level3.ssl.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 23.212.62.95:443 for server https://level3.ssl.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 23.212.62.96:443 for server https://level3.ssl.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.5:443 for server https://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.1:443 for server https://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.8:443 for server https://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.3:443 for server https://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.6:443 for server https://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.4:443 for server https://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.7:443 for server https://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.2:443 for server https://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 23.212.62.95:80 for server http://level3.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 23.212.62.96:80 for server http://level3.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 23.212.62.84:80 for server http://level3.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 23.212.62.89:80 for server http://level3.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.5:80 for server http://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.1:80 for server http://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.8:80 for server http://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.3:80 for server http://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.6:80 for server http://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.4:80 for server http://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.7:80 for server http://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {2a2c} [INFO] - adding network address 137.221.64.2:80 for server http://us.cdn.blizzard.com/
+11/3 19:32:19.744  2026-11-03T19:29:00 {80ac} [INFO] - Initialization step - FETCHING_CDN_CONFIG
+11/3 19:32:19.744  2026-11-03T19:29:00 {80ac} [INFO] - Initialization step - FETCHING_BUILD_CONFIG
+11/3 19:32:19.744  2026-11-03T19:29:00 {80ac} [INFO] - no patch configuration
+11/3 19:32:19.744  2026-11-03T19:29:00 {80ac} [INFO] - Prepatch
