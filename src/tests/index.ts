@@ -1,6 +1,6 @@
 // Every test module, imported for the registerTest calls it makes. A test
-// file that is not listed here never loads, and the VM harness checks this
-// list before it boots a VM (scripts/vmtest/TrainVMTest.psm1).
+// file that is not listed here never loads, and the runner
+// (scripts/wc3test) reports its tests as unknown.
 import './damageTest'; // a peasant's tools add no damage
 import './burnTest'; // burning train: production lock and wrecked end state
 import './shopTest'; // Repair Train purchase effect

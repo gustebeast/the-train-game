@@ -6,7 +6,7 @@ import { onSaveCatalogReady } from '../saveSync';
 /** In-map half of the automated test harness.
  *
  *  A test is a function that measures something and reports `key=value` lines.
- *  The host-side runner (scripts/vmtest) boots the map in a VM, waits for the
+ *  The runner (scripts/wc3test) loads the map in a hidden WC3, waits for the
  *  ready marker, sends `-test <name>`, then reads the result file back out.
  *
  *  Writing a new test is two steps:
@@ -21,7 +21,7 @@ import { onSaveCatalogReady } from '../saveSync';
  *    // src/tests/index.ts
  *    import './myTest';
  *
- *  Then from the host:  Invoke-MapTest -Test mystuff
+ *  Then:  npm run build && scripts/wc3test/wc3-test mystuff
  *
  *  Files land in Documents\Warcraft III\CustomMapData\TheTrainGame\.
  *  Everything is written through Preload, which is the only way a running map
@@ -272,7 +272,7 @@ function startTest(name: string): void {
  *  Call once from main.ts after all test modules have been imported.
  *
  *  Pass `autoRun` to start that test as soon as play begins, with no chat
- *  command at all: `initTestKit('damage')`. Typing the command over VNC is the
+ *  command at all: `initTestKit('damage')`. Typing the command is the
  *  most fragile step in a run — WC3 samples the keyboard once per render frame,
  *  so fast input transposes characters — and autoRun removes it entirely. Build
  *  your own branch with it set while iterating on one test; leave it off for
@@ -296,7 +296,7 @@ export function initTestKit(autoRun?: string): void {
     names.push(test.name);
   }
   // Tell the runner the map starts its own test, so it does not type a chat
-  // command the map does not need. Typing over VNC is the slowest and least
+  // command the map does not need. Typing is the slowest and least
   // reliable step in a run, and with autoRun set it is pure waste: the test has
   // already begun by the time the command could land.
   if (autoRun != null) {

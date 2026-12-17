@@ -17,9 +17,9 @@ this skill only bootstraps you into the role and does not restate it.
 
 1. **Read the protocol.** Read `SUBAGENT_README.md` in full before acting.
 2. **Check your worktree exists.** If `.worktrees/<name>/` is missing, run the
-   one-time setup in the README (worktree + `node_modules` junction).
+   one-time setup in the README (worktree + `node_modules` link).
 3. **Sync your branch** — do this at the start of every prompt:
-   ```powershell
+   ```bash
    git -C .worktrees/<name> merge main
    ```
    If all your work is already merged (`git -C .worktrees/<name> log main..HEAD
@@ -33,15 +33,15 @@ this skill only bootstraps you into the role and does not restate it.
 
 - **Edit only inside `.worktrees/<name>/`.** The lead is using the main
   checkout. Never edit, build, or switch branches there.
-- ⚠️ **PowerShell cwd resets between turns**, back to the main checkout. Every
-  git/typecheck call must either start with `Set-Location` into your worktree
-  in the *same* command, or use `git -C .worktrees/<name>`. Never rely on cwd
+- ⚠️ **The shell's cwd can reset between turns**, back to the main checkout.
+  Every git/typecheck call must either start with `cd` into your worktree in
+  the *same* command, or use `git -C .worktrees/<name>`. Never rely on cwd
   persisting. Bare `git commit` after a turn boundary has twice committed to
   the wrong branch — check the branch name in commit output.
 - You **may** build your own branch, but only with your worktree as cwd:
-  `cd .worktrees/<name>; npm run build`.
-- **Never launch WC3 on the host** (`BuildAndLaunch.bat`). Test via your VM:
-  `scripts/vmtest/run-test.ps1 -Vm <name> -Map .worktrees/<name>/dist/bin/TheTrainGame.w3x`
+  `cd .worktrees/<name> && npm run build`.
+- **Never launch WC3 on the user's desktop.** Test hidden, from your worktree:
+  `cd .worktrees/<name> && scripts/wc3test/wc3-test <test> [<test> ...]`
 - **Never merge to `main`.** That is the lead's job.
 - Ignore the hook's "Pending sub-agent submissions" section — that's the
   lead's merge queue, not yours. Only act on "behind main" if *your*

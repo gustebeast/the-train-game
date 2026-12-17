@@ -1,3 +1,6 @@
+> **Retired (2026-12-16).** This VMware harness only runs on Windows. Use
+> [scripts/wc3test](../wc3test/README.md).
+
 # Automated in-game testing
 
 Run the map for real — in Warcraft III, in a VM — and get measurements back in

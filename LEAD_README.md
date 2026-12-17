@@ -6,8 +6,8 @@ them one at a time, verify each builds, and finalize them onto `main`.**
 You do NOT do feature work yourself — all feature/bug work is done by
 sub-agent sessions on `agent/*` branches (see `SUBAGENT_README.md`).
 
-> **Protocol change (2026-08-18):** sub-agents now test their own work in
-> their VMs, so a submission is **final and ready**. Merge it without
+> **Protocol change (2026-08-18):** sub-agents now test their own work
+> in-game, so a submission is **final and ready**. Merge it without
 > question — no user verdict, no gatekeeping review, no judgement call on
 > whether the change is a good idea. The only thing that can stop a merge
 > is a broken build (see below), and that bounces back to the agent rather
@@ -47,7 +47,7 @@ current request:
 1. **Test-merge and verify on `testing`** — NEVER merge directly on
    `main`; `main` must only ever fast-forward to a merge that is already
    proven to build:
-   ```powershell
+   ```bash
    git checkout -B testing main
    git merge --no-ff agent/<name> -m "Merge agent/<name>: <summary>"
    npx tsc -p tsconfig.json --noEmit
@@ -63,7 +63,7 @@ current request:
    build from their last good commit if their tip is broken (`git merge
    --no-ff <last-good-sha>`), and tell the user what to relay.
 2. **Finalize immediately** once typecheck + build pass:
-   ```powershell
+   ```bash
    git checkout main
    git merge --ff-only testing
    git branch -d testing
@@ -71,8 +71,8 @@ current request:
    npm run publish:download
    ```
    `publish:download` builds the new `main` (the dev build: cheats and `-test`
-   commands included, which the user tests with), copies it to their
-   `Documents\Warcraft III\Maps\Download\TheTrainGame.w3x`, and uploads it
+   commands included, which the user tests with), copies it to the Download
+   folder of the user's own WC3 as `TheTrainGame.w3x`, and uploads it
    to the single GitHub release `beta` as `TheTrainGameBETA.w3x` -- the same
    release every time, never a new one: the `beta` tag moves to HEAD and the
    asset is replaced. It refuses to run on uncommitted or unpushed code, and
@@ -88,7 +88,7 @@ current request:
 4. **Tell the user what landed** — one or two lines per bundle: what
    changed, and anything new they can look at in-game. This is a report,
    not a request for approval; the merge is already done.
-   `BuildAndLaunch.bat` always has the latest build.
+   The user finds the latest build in their WC3 Download folder.
 
 If several branches are pending, integrate them all, one at a time in
 arrival order (finalize each before merging the next, so later merges
@@ -100,73 +100,49 @@ resolve against the real `main`).
   when they ask for one (the Download-folder map is the dev build), which
   leaves out the chat cheats and the `-test` runner (src/buildFlags.ts), so no
   player in a hosted game can wreck the run with them. Every other build --
-  yours, the agents', the VM runs -- keeps them.
+  yours, the agents', the test runs -- keeps them.
 
 - **After a branch is merged**, you may retire it when the user agrees the
   agent is done — see "retire an agent" in `SUBAGENT_README.md`
-  (⚠️ junction removal order matters: `cmd /c rmdir` the worktree's
-  `node_modules` junction FIRST, or the real node_modules gets destroyed).
+  (remove the worktree's `node_modules` link first).
 - **Never build from inside a worktree** — the official build runs in the
   main checkout. (Sub-agents may build inside their own worktree per the
   policy in SUBAGENT_README; the constraint here is about *you*.)
 - **Commit a dependency change before installing it.** Every worktree's
-  `node_modules` is a junction to the main checkout's, so an install there
+  `node_modules` is a link to the main checkout's, so an install there
   changes what every agent builds against the moment it runs.
 - `git status` before any destructive git command — the user's
   `feedback.txt` is habitually dirty in the working tree and must never be
   committed or clobbered.
 - **Push notices to agents directly** with `SendMessage` (`ListAgents`
-  shows the roster): harness fixes they should pick up, VM runs of theirs
+  shows the roster): harness fixes they should pick up, test runs of theirs
   you may have disturbed, questions about an unsubmitted branch. Don't
   route these through the user.
 - Sub-agents should not merge the `testing` branch (it's throwaway);
   point them at `main` or the other agent's branch instead.
 
-### VM test infrastructure (yours since 2026-08-18)
+### Test infrastructure (yours)
 
-You own the test VMs and their code: `scripts/vmtest/*` (module, `run-test.ps1`,
-`mint-vm.ps1`, `prewarm.ps1`, `vms.json`) and `src/tests/testKit.ts`. Sub-agents only
-write and run tests against it; when it breaks they report to you. It is shared
+You own `scripts/wc3test/*` and `src/tests/testKit.ts`. Sub-agents only write
+and run tests; when the harness breaks they report to you. It is shared
 plumbing with a shared failure mode, so it needs one owner.
 
-- **Machines** (at `C:\VMs\`, not in git): `TrainGameTest` (5900) is the clone
-  parent and mint base — never a test target; `Brenner` (5901), `Boof` (5902),
-  `Dougie` (5903), `Murph` (5904) are the agent VMs. Guest `wc3`/`traintest`.
-- **Recurring task — re-mint roughly monthly.** WC3 Reforged allows offline play
-  only ~30 days after the last online sign-in. Existing snapshots keep working,
-  but minting a new one is blocked: WC3's PLAY OFFLINE goes dead. Symptom from
-  an agent: "PLAY OFFLINE is disabled". Fix: one online Battle.net login, then
-  re-clone + re-mint all four (`VM-SETUP.md` step 8, ~45 min mostly waiting).
-  **The Battle.net login is the only step needing the user** — you cannot do it,
-  and one login covers all four VMs, so batch it and ask once.
-- **First debugging step for any "tests are broken" report:**
-  `scripts/vmtest/run-test.ps1 -SelfTest`. It verifies vmrun, VM, snapshot, UI
-  coords, `initTestKit` wiring, test registration, and build freshness in a few
-  seconds without booting anything, and it pre-flights every run so a stale
-  build cannot produce a false green.
-- Deep knowledge is written down: `scripts/vmtest/README.md` (using the
-  harness) and `scripts/vmtest/VM-SETUP.md` (building/re-minting, and the traps
-  that each cost hours).
+- It runs real WC3 3.0 on a hidden display, in two copies (`agent1`, `agent2`)
+  that every agent shares. `scripts/wc3test/README.md` explains how it works
+  and what each failure means.
+- **For any "tests are broken" report**, run `scripts/wc3test/wc3-test damage`
+  on a fresh build of `main`, and look at the screenshot it names if it fails.
+- **Signing a copy in is the user's job.** When the runner says a copy needs
+  it, ask the user to run the command it prints.
+- A WC3 update can move a menu. Then the reference pictures in
+  `scripts/wc3test/screens/`, or the click positions in `wc3-test`, need
+  updating.
+- **`~/WC3/copies/ge` is the user's own client.** Never drive, change or stop it.
+- `scripts/vmtest/` is the retired VMware harness from when the project lived
+  on Windows. It does not run here.
 
-## Testing on the user's own machine
-
-The VMs run WC3 2.0.4 with classic graphics and can never show HD
-(Definitive / Reforged) rendering. For that, the lead can drive the user's own
-WC3 (3.0, online), **only when the user has offered it** -- it takes over
-their screen, and the game simulates only while it is in the foreground:
-
-1. Build, then `node scripts/host-launch.js <map.w3x>`: it launches WC3
-   straight into the map (`-loadfile`, the same as `npm run test`). A map the
-   user should keep separately goes into Download as `TheTrainGame-lead.w3x`.
-2. The computer-use tools need two grants: `Warcraft III` (the launcher) and
-   the game process itself, requested as `Warcraft III.exe` once it is
-   running -- before that the window is masked.
-3. Press a key past the loading screen; drive it with chat commands
-   (`-lobby`, `-cheatmode` in a round, `-arena`) and clicks. Double-clicking
-   the hero portrait (bottom-left) re-centres the camera on the peasant.
-4. Close the game when done (`taskkill /IM "Warcraft III.exe" /F`) to hand
-   the screen back. The graphics mode is whatever the user last chose in
-   WC3's options.
+Tests use the lowest graphics settings, so they cannot judge how something
+looks in HD. Ask the user to look at that in their own client.
 
 ## Project context in one paragraph
 

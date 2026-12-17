@@ -6,29 +6,28 @@ branch inside your own git worktree. A separate **lead** session (the
 user's main Claude chat) merges your branch into `main` and runs the official
 build. You never merge to `main`, and you never build or launch anything in the
 main checkout — but you **may** build your own branch inside your own worktree
-to test it on your VM (see "Building & testing your branch" below).
+to test it in-game (see "Building & testing your branch" below).
 
 The user will give you an agent name (e.g. `terrain`, `heroes`). If they
 didn't, ask for one before doing anything. Your branch is `agent/<name>` and
 your worktree is `.worktrees/<name>/` inside the main project folder:
-`C:\Users\gus\Sync\Documents\Games\Warcraft3\TheTrainGame`
+`/home/gus/Projects/the-train-game`
 
 ## One-time setup (first prompt only)
 
 Skip this if `.worktrees/<name>/` already exists.
 
-```powershell
+```bash
 # From the main project folder
 git worktree add .worktrees/<name> -b agent/<name> main
 
-# Give the worktree access to node_modules via a junction (no npm install needed)
-New-Item -ItemType Junction -Path ".worktrees\<name>\node_modules" -Target "C:\Users\gus\Sync\Documents\Games\Warcraft3\TheTrainGame\node_modules"
+# Share the main checkout's node_modules through a link (no npm install needed)
+ln -s ../../node_modules .worktrees/<name>/node_modules
 ```
 
-> ⚠️ **Junction hazard:** never run `git worktree remove`, `Remove-Item -Recurse`,
-> or any recursive delete on your worktree while the junction exists — they
-> follow the junction and delete the REAL `node_modules`. See the retire
-> procedure at the bottom for the safe order.
+> ⚠️ `node_modules` is a link to the main checkout's real folder. Never run
+> `npm install` or `npm ci` in your worktree, and never delete
+> `node_modules/*`: both would change it for every agent.
 
 ## At the START of every prompt
 
@@ -50,13 +49,13 @@ has two sections — as a sub-agent, here is how to handle them:
 
 Sync at the start of every prompt even if no hook notice appeared yet:
 
-```powershell
+```bash
 git -C .worktrees/<name> merge main
 ```
 
 **If all your work has been merged into main** (i.e. `git -C .worktrees/<name> log main..HEAD --no-merges` prints nothing), sync by resetting instead of merging, so your branch doesn't accumulate empty sync-merge commits that make the lead's "pending submissions" notice list you as having work when you don't:
 
-```powershell
+```bash
 git -C .worktrees/<name> reset --hard main
 ```
 
@@ -92,11 +91,11 @@ worktree has uncommitted changes from a previous prompt, commit them first.
   below.)
 - All commands run with `git -C .worktrees/<name>` or with the worktree as cwd.
 - **Never run `npm run build` from the main checkout**, and never run
-  `BuildAndLaunch.bat` (it launches WC3 on the developer's own desktop). The
+  `npm run test` (it tries to launch WC3 on the user's own desktop). The
   official `dist/bin` build and merges to `main` are the lead's job.
 - For a quick correctness pass without a full build, typecheck:
-  ```powershell
-  cd .worktrees/<name>; npx tsc -p tsconfig.json --noEmit
+  ```bash
+  cd .worktrees/<name> && npx tsc -p tsconfig.json --noEmit
   ```
 - Avoid editing binary files under `maps/TheTrainGame.w3x/` unless the task
   requires it — binary conflicts can't be merged. If you must, tell the user
@@ -155,14 +154,15 @@ writes only inside your worktree** and never touches the main checkout's
 `dist/bin`. The build no longer rewrites `tsconfig.json`, so there is nothing
 to restore afterwards.
 
-```powershell
+```bash
 # ALWAYS cd into your worktree first — never build from the main checkout.
 cd .worktrees/<name>
 npm run build          # writes .worktrees/<name>/dist/bin/TheTrainGame.w3x
 ```
 
 **Handing the user a branch build to try:** copy it into their WC3 Download
-folder as `TheTrainGame-<name>.w3x`, never over `TheTrainGame.w3x`. That
+folder (`~/WC3/copies/ge/pfx/drive_c/users/steamuser/Documents/Warcraft III/Maps/Download/`)
+as `TheTrainGame-<name>.w3x`, never over `TheTrainGame.w3x`. That
 file is `main`'s build: the lead's publish step rewrites it (and the GitHub
 `beta` release) after every merge, and a branch build in its place gets
 mistaken for main.
@@ -172,41 +172,30 @@ Rules that keep this safe:
 - **cd into your worktree before building.** The build keys off the current
   directory; run it from the main checkout and you overwrite the lead's
   `dist/`. `dist/` and `*.log` are git-ignored, so a build leaves no trace.
-- **Never launch WC3 on the host** (`BuildAndLaunch.bat`, or the game
-  executable) — that steals the developer's desktop. Test through your VM
-  instead.
+- **Never launch WC3 on the user's desktop.** Test with `wc3-test`, which
+  runs it on a hidden display.
 
-Then test your fresh build in your VM — point the runner at your worktree's
-build with `-Map`:
+Then test your fresh build in-game, from your worktree:
 
-```powershell
-# Automated headless measurement (see scripts/vmtest/README.md):
-powershell -File scripts/vmtest/run-test.ps1 -Test <name> -Vm <yourvm> `
-  -Map .worktrees/<name>/dist/bin/TheTrainGame.w3x
-
-# Or an interactive session you (or the user) can watch and play:
-powershell -File scripts/vmtest/manual-session.ps1 -Vm <yourvm> `
-  -Map .worktrees/<name>/dist/bin/TheTrainGame.w3x
+```bash
+scripts/wc3test/wc3-test <test> [<test> ...]
 ```
 
-The runner **auto-targets your own VM** from your branch (`agent/<name>`), so
-you normally pass no `-Vm` at all. If your VM has no minted snapshot yet
-(`ready:false` in `scripts/vmtest/vms.json`), ask the lead to mint it — there
-is no shared fallback; the runner refuses `shared`/`base`/`traingametest`
-because that is the clone parent and testing on it can corrupt in-flight clones.
+It runs on a hidden display, takes about 25 s for a short test once a game is
+open, and refuses a build older than your source. Agents share two game copies;
+the runner picks a free one or waits. `scripts/wc3test/README.md` covers
+writing tests, screenshots, chat commands and what each failure means.
 
-**The VM infrastructure is lead-owned.** You write and run tests; you do not
-edit `scripts/vmtest/*`, `src/tests/testKit.ts`, or re-mint VMs. When the harness
-misbehaves, run `scripts/vmtest/run-test.ps1 -SelfTest` first — it checks
-vmrun, your VM, the snapshot, UI coords, `initTestKit` wiring, test
-registration, and whether the built map is actually newer than `src/` — and
-report that output to the lead rather than fixing the plumbing yourself.
+**The test infrastructure is lead-owned.** You write and run tests; you do not
+edit `scripts/wc3test/*` or `src/tests/testKit.ts`. If the harness itself
+misbehaves, report it to the lead. If it says a copy needs signing in, pass the
+command it prints to the user; never enter a password.
 
 ## At the END of every prompt
 
 1. Run the typecheck (above). Fix errors before submitting.
 2. Commit everything with a descriptive message:
-   ```powershell
+   ```bash
    git -C .worktrees/<name> add -A
    git -C .worktrees/<name> commit -m "..."
    ```
@@ -231,7 +220,7 @@ report that output to the lead rather than fixing the plumbing yourself.
 
    **Submitting means the work is finished and tested.** The lead merges
    submissions without review or a user test gate — nobody downstream will
-   catch a half-done change for you. Test it on your VM first.
+   catch a half-done change for you. Test it in-game first.
 
 ## Messages from the lead
 
@@ -240,14 +229,14 @@ from="lead">`). Expect:
 
 - **`Merged: ...`** — your submission is on `main`. Sync (reset or merge,
   per "Sync your branch") before your next piece of work.
-- **Notices** — e.g. a harness fix landed, or a VM run of yours overlapped
+- **Notices** — e.g. a harness fix landed, or a test run of yours overlapped
   something and should be rerun. Act on them as you would a user request,
-  as long as they stay within your own worktree, branch and VM.
+  as long as they stay within your own worktree and branch.
 - **Questions** — e.g. "is this commit meant to be submitted?". Reply with
   `SendMessage` to `lead`.
 
-Message the lead (not the user) for harness/VM breakage too: include the
-`run-test.ps1 -SelfTest` output. Messages only reach sessions in the same
+Message the lead (not the user) for test-harness breakage too: include
+`wc3-test`'s output and the screenshot path it names. Messages only reach sessions in the same
 permission mode as yours; if a send reports it was held, tell the user.
 
 ## Project orientation
@@ -281,17 +270,15 @@ work in progress, not a merge request.
 
 To merge a submitted branch and build:
 
-```powershell
+```bash
 git merge --no-ff agent/<name> -m "Merge agent/<name>: <summary>"
-npm run build          # or double-click BuildAndLaunch.bat to build + launch
+npm run build
 ```
 
-To retire an agent, remove the junction FIRST (with `cmd /c rmdir`, which
-deletes only the link — recursive deletes follow it and destroy the real
-`node_modules`), then the worktree:
+To retire an agent, remove the link first, then the worktree:
 
-```powershell
-cmd /c rmdir ".worktrees\<name>\node_modules"
+```bash
+rm .worktrees/<name>/node_modules          # no trailing slash: this is the link
 git worktree remove .worktrees/<name>
 git branch -d agent/<name>
 ```

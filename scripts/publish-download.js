@@ -17,14 +17,14 @@
 // Usage: npm run publish:download
 const { execSync, execFileSync } = require('child_process');
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 
-const DEST = 'C:\\Users\\gus\\Documents\\Warcraft III\\Maps\\Download\\TheTrainGame.w3x';
+const DEST = path.join(os.homedir(), 'WC3/copies/ge/pfx/drive_c/users/steamuser/Documents/Warcraft III/Maps/Download/TheTrainGame.w3x');
 const BUILT = path.join('dist', 'bin', 'TheTrainGame.w3x');
 const TAG = 'beta';
 const ASSET = path.join('dist', 'TheTrainGameBETA.w3x');
-const GH_DEFAULT = 'C:\\Program Files\\GitHub CLI\\gh.exe';
-const gh = fs.existsSync(GH_DEFAULT) ? GH_DEFAULT : 'gh';
+const gh = 'gh'; // package: github-cli
 
 function git(...args) {
   return execFileSync('git', args, { encoding: 'utf8' }).trim();

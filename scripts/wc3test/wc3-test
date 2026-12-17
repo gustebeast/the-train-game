@@ -1,0 +1,259 @@
+#!/usr/bin/env python3
+"""Run the map's in-game tests in a hidden Warcraft III and print the results.
+
+  wc3-test damage burn      run these tests, in this order, in one match
+  wc3-test --all            every registered test except the bf* balance ones
+  wc3-test --close          shut down the parked copies
+
+Uses the map built in the worktree you are standing in. Exits 0 only if every
+test finished with no FAIL line. Nothing is retried: a step that does not reach
+the expected screen stops the run and saves a screenshot. See README.md.
+"""
+import argparse, fcntl, os, random, re, shutil, subprocess, sys, time
+from pathlib import Path
+from PIL import Image, ImageChops, ImageStat
+
+HERE = Path(__file__).resolve().parent
+WC3 = Path(os.environ.get('WC3_HOME', Path.home()/'WC3'))
+WINESERVER = WC3/'proton/GE-Proton11-19-x86_64/files/bin/wineserver'
+COPIES = ['agent1', 'agent2']      # 'ge' is the user's own client: never drive it
+IDLE_CLOSE = 15*60                 # seconds a parked copy stays open (it uses about a third of a core)
+# Where each reference image in screens/ sits on the 1280x720 display.
+SCREENS = {'menu': (920, 260), 'single': (920, 115), 'create': (50, 78), 'toplevel': (505, 138),
+           'testfolder': (505, 137), 'lobby': (50, 80), 'login': (460, 288), 'results': (70, 28),
+           'gamemenu': (585, 91), 'endgame': (556, 91), 'disconnect': (565, 191)}
+REF = {n: Image.open(HERE/'screens'/f'{n}.png').convert('RGB') for n in SCREENS}
+T0 = time.time()
+def log(m): print(f'[{time.time()-T0:5.1f}s] {m}', flush=True)
+class Stop(Exception): pass
+
+class Copy:
+    def __init__(s, name):
+        s.name, s.root = name, WC3/'copies'/name
+        s.docs = s.root/'pfx/drive_c/users/steamuser/Documents/Warcraft III'
+        s.out = s.docs/'CustomMapData/TheTrainGame'
+        s.parked = s.root/'parked'       # exists while the copy waits at the map list
+        s.shot_file = Path(os.environ.get('XDG_RUNTIME_DIR', '/tmp'))/f'wc3-{name}.png'
+        s.lock = None
+    def try_lock(s):
+        f = open(s.root/'lock', 'w')
+        try: fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError: return False
+        s.lock = f; return True
+
+    # --- the hidden display ---
+    def env(s): return {**os.environ, 'DISPLAY': (s.root/'display').read_text().strip()}
+    def x(s, *a): return subprocess.run(['xdotool', *map(str, a)], env=s.env(), capture_output=True, text=True, timeout=10).stdout
+    def titles(s):
+        if not (s.root/'display').exists(): return []
+        return [s.x('getwindowname', w).strip() for w in s.x('search', '--onlyvisible', '--name', '.+').split()]
+    def procs(s, pattern):
+        """(pid, environment) of this copy's Windows programs whose command line matches."""
+        want = f'STEAM_COMPAT_DATA_PATH={s.root}'.encode()
+        for p in Path('/proc').iterdir():
+            if not p.name.isdigit(): continue
+            try:
+                if re.match(rb'[A-Z]:.*' + pattern, (p/'cmdline').read_bytes(), re.S):
+                    e = (p/'environ').read_bytes().split(b'\0')
+                    if want in e: yield int(p.name), e
+            except OSError: pass
+    def shot(s):
+        """The current screen, or None if nothing is running there."""
+        sock = next((v[25:].decode() for _, e in s.procs(rb'(Warcraft III|Battle\.net)\.exe') for v in e
+                     if v.startswith(b'GAMESCOPE_WAYLAND_DISPLAY')), None)
+        if sock is None: return None
+        s.shot_file.unlink(missing_ok=True)
+        subprocess.run(['gamescopectl', 'screenshot', str(s.shot_file)], capture_output=True, timeout=10,
+                       env={**os.environ, 'GAMESCOPE_WAYLAND_DISPLAY': sock.lstrip('=')})
+        for _ in range(60):              # written in the background: wait until it decodes
+            try:
+                with Image.open(s.shot_file) as i: return i.convert('RGB')
+            except (OSError, SyntaxError): time.sleep(.05)
+        return None
+    def seen(s, img, name):
+        if img is None or img.size != (1280, 720): return False
+        (x, y), ref = SCREENS[name], REF[name]
+        return sum(ImageStat.Stat(ImageChops.difference(img.crop((x, y, x+ref.width, y+ref.height)), ref)).mean)/3 < 12
+    def wait_screen(s, name, timeout):
+        end = time.time()+timeout
+        while time.time() < end:
+            img = s.shot()
+            if s.seen(img, name): return
+            if name == 'menu' and s.seen(img, 'login'): raise Stop('the game itself asks for a login. ' + s.sign_in())
+            if s.seen(img, 'disconnect'): raise Stop('disconnected: this Battle.net account signed in somewhere else')
+            time.sleep(.15)
+        raise Stop(f'never saw the "{name}" screen within {timeout}s')
+    def sign_in(s): return f'The USER must sign this copy in once: {HERE}/wc3-bnet {s.name}'
+
+    # WC3 samples input once per rendered frame, so every press is held and every click settles before the cursor moves.
+    def click(s, x, y, double=False):
+        s.x('mousemove', x, y); time.sleep(.3)
+        for _ in range(2 if double else 1): s.x('mousedown', 1); time.sleep(.1); s.x('mouseup', 1); time.sleep(.1)
+        time.sleep(.3); s.x('mousemove', 640, 705)      # off the parts being recognised
+    def key(s, k): s.x('keydown', k); time.sleep(.06); s.x('keyup', k); time.sleep(.09)
+    def chat(s, text):
+        s.key('Return'); time.sleep(.5)
+        for c in text: s.key({'-': 'minus', ' ': 'space'}.get(c, c))
+        time.sleep(.3); s.key('Return')
+
+    # --- life cycle ---
+    def stop(s):
+        e = {**os.environ, 'WINEPREFIX': str(s.root/'pfx')}; s.parked.unlink(missing_ok=True)
+        if subprocess.run([WINESERVER, '-k'], env=e, capture_output=True).returncode == 0:
+            subprocess.run([WINESERVER, '-w'], env=e, capture_output=True, timeout=30); time.sleep(1)
+    def start(s):
+        s.stop(); (s.root/'display').unlink(missing_ok=True)
+        log(f'{s.name}: starting Battle.net (hidden)')
+        with open(s.root/'run.log', 'w') as f:
+            subprocess.Popen([HERE/'wc3-run', s.name, s.root/'pfx/drive_c/Program Files (x86)/Battle.net/Battle.net.exe', '--disable-gpu'],
+                             stdout=f, stderr=f, stdin=subprocess.DEVNULL, start_new_session=True)
+        end, login_since = time.time()+90, None
+        while 'Battle.net' not in (t := s.titles()):
+            # The login window flashes up on a normal sign-in; staying there means the saved session is dead.
+            login_since = (login_since or time.time()) if 'Battle.net Login' in t else None
+            if time.time() > end or (login_since and time.time()-login_since > 20):
+                raise Stop(f'Battle.net did not sign in by itself (windows: {t}). ' + s.sign_in())
+            time.sleep(.5)
+        time.sleep(3)
+        log('signed in, starting Warcraft III')
+        e = s.env(); e.pop('WAYLAND_DISPLAY', None)
+        subprocess.Popen([HERE/'wc3-bnet', s.name, '--exec=launch W3'], env=e, stdin=subprocess.DEVNULL,
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+        end = time.time()+60
+        while 'Warcraft III' not in s.titles():
+            if time.time() > end: raise Stop('Warcraft III never opened a window')
+            time.sleep(.5)
+        s.wait_screen('menu', 60)
+        # The app is only needed to start the game. Left open, it pops up over the game when another copy signs in.
+        for pid, _ in list(s.procs(rb'Battle\.net\.exe')):
+            try: os.kill(pid, 15)
+            except OSError: pass
+        s.click(1030, 283); s.wait_screen('single', 15); time.sleep(.5)
+        s.click(1030, 263); s.wait_screen('create', 20); s.wait_screen('toplevel', 15)
+        log('at the map list')
+    def load(s, mapfile):
+        """From the map list into a live match."""
+        s.parked.unlink(missing_ok=True)
+        d = s.docs/'Maps/Test'; d.mkdir(parents=True, exist_ok=True)
+        for old in d.glob('ZZ*.w3x'): old.unlink()
+        # A new name every time: WC3 refuses a map whose bytes changed under a name it knows. The folder is
+        # entered only after the copy, which is what makes WC3 read it again.
+        shutil.copyfile(mapfile, d/f'ZZ{random.randrange(10**8, 10**9)}.w3x')
+        if s.out.exists():
+            for old in s.out.glob('test_*.txt'): old.unlink()
+        s.click(640, 286, double=True); s.wait_screen('testfolder', 10); time.sleep(.5)
+        s.click(640, 186); time.sleep(.7)
+        s.click(1097, 567); s.wait_screen('lobby', 15); time.sleep(.5)
+        s.click(1097, 568)
+        end, ready = time.time()+60, s.out/'test_ready.txt'
+        while not (ready.exists() and '"ready"' in ready.read_text()):
+            if time.time() > end:
+                raise Stop('the map never wrote its ready marker: it threw while loading, or main.ts does not call initTestKit()')
+            s.key('space'); time.sleep(.3)
+        names = re.findall(r'"([^"]+)"', ready.read_text())[1:]
+        s.auto = next((n[8:] for n in names if n.startswith('autorun=')), None)
+        s.known = [n for n in names if not n.startswith('autorun=')]
+        log('map is live'); time.sleep(.7)
+    def run(s, test, timeout):
+        if test not in s.known: raise Stop(f'the map has no test called "{test}". It has: {" ".join(s.known)}')
+        if s.auto and s.auto != test: raise Stop(f'main.ts auto-runs "{s.auto}", so "{test}" would be ignored')
+        out, t = s.out/f'test_{test}.txt', time.time()
+        if not s.auto: out.unlink(missing_ok=True); s.chat('-test '+test)
+        lines = []
+        while time.time()-t < timeout:
+            if out.exists(): lines = re.findall(r'"([^"]*)"', out.read_text())
+            if 'done' in lines: break
+            time.sleep(.25)
+        res = [l for l in lines if l not in ('started', 'done')]
+        why = ('no results file' if not lines else 'never called t.done()' if 'done' not in lines else
+               'finished without reporting anything' if not res else 'has FAIL lines' if any('=FAIL' in l for l in res) else '')
+        print(f'{"FAIL" if why else "PASS"} {test} ({time.time()-t:.0f}s)' + (f': {why}' if why else ''))
+        for l in res: print('    '+l)
+        sys.stdout.flush(); return not why
+    def park(s):
+        """Leave the match and wait at the map list, so the next run skips the ~40 s start."""
+        s.key('F10'); s.wait_screen('gamemenu', 5); time.sleep(.3)
+        s.key('e'); s.wait_screen('endgame', 5); time.sleep(.3)
+        s.key('q'); s.wait_screen('results', 10); time.sleep(.5)
+        s.click(78, 693); s.wait_screen('testfolder', 10); time.sleep(.5)
+        s.click(640, 152, double=True); s.wait_screen('toplevel', 10)
+        stamp = str(time.time()); s.parked.write_text(stamp)
+        subprocess.Popen([sys.executable, __file__, '--idle-close', s.name, stamp], start_new_session=True,
+                         stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+def idle_close(name, stamp):
+    time.sleep(IDLE_CLOSE); c = Copy(name)
+    if c.try_lock() and c.parked.exists() and c.parked.read_text() == stamp: c.stop()
+
+def pick(name):
+    """The named copy, or any free one, a parked one first. Waits its turn when all are busy."""
+    cs = [Copy(n) for n in ([name] if name else COPIES)]
+    if name and name not in COPIES: sys.exit(f'{name} is not a test copy; use one of {", ".join(COPIES)}')
+    told = False
+    while True:
+        for c in sorted(cs, key=lambda c: not c.parked.exists()):
+            if c.try_lock(): return c
+        if not told: log('every copy is busy; waiting for one'); told = True
+        time.sleep(1)
+
+def built_map(arg):
+    top = subprocess.run(['git', 'rev-parse', '--show-toplevel'], capture_output=True, text=True).stdout.strip()
+    m = (arg or Path(top or HERE.parents[1])/'dist/bin/TheTrainGame.w3x').resolve()
+    if not m.is_file(): sys.exit(f'no map at {m}; run npm run build')
+    repo = m.parents[2]
+    for d in ('src', 'maps'):        # a pass against the previous build is worse than a failure
+        for p in (repo/d).rglob('*'):
+            if p.is_file() and p.stat().st_mtime > m.stat().st_mtime:
+                sys.exit(f'STALE BUILD: {p.relative_to(repo)} is newer than {m}; run npm run build')
+    return m
+
+def main():
+    if sys.argv[1:2] == ['--idle-close']: return idle_close(*sys.argv[2:4])
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('tests', nargs='*')
+    ap.add_argument('--all', action='store_true', help='every registered test except bf*')
+    ap.add_argument('--map', type=Path, help='a built .w3x (default: the one in this worktree)')
+    ap.add_argument('--copy', help=f'{" or ".join(COPIES)} (default: whichever is free)')
+    ap.add_argument('--timeout', type=int, default=180, help='seconds allowed per test')
+    ap.add_argument('--fresh', action='store_true', help='restart the game even if a parked copy is ready')
+    ap.add_argument('--keep', action='store_true', help='stay in the match afterwards')
+    ap.add_argument('--chat', action='append', default=[], metavar='TEXT', help='type this in the match before the tests; repeatable')
+    ap.add_argument('--shot', type=Path, metavar='PNG', help='save a screenshot at the end of the match')
+    ap.add_argument('--close', action='store_true', help='shut down the parked copies and exit')
+    a = ap.parse_args()
+    if a.close:
+        for n in COPIES:
+            c = Copy(n); print(f'{n}: '+('closed' if c.try_lock() and (c.stop() or True) else 'busy, left alone'))
+        return
+    if not (a.tests or a.all or a.chat or a.shot): ap.error('name a test, or use --all')
+    m = built_map(a.map); c = pick(a.copy); ok = False; match = False
+    try:
+        # One copy at a time from sign-in until its map is live. The copies share one account, so a sign-in
+        # disconnects every other copy: harmless in a running match, fatal in the menus. And two sign-ins at
+        # the same instant end each other's saved session.
+        with open(WC3/'signin.lock', 'w') as gate:
+            fcntl.flock(gate, fcntl.LOCK_EX)
+            if not a.fresh and c.parked.exists() and c.seen(c.shot(), 'toplevel'): log(f'{c.name}: reusing the parked game')
+            else: c.start()
+            c.load(m)
+        match = True
+        for text in a.chat: c.chat(text); time.sleep(1)
+        ok = all([c.run(t, a.timeout) for t in (a.tests or ([n for n in c.known if not n.startswith('bf')] if a.all else []))])
+        if a.shot:
+            if c.shot() is None: raise Stop('could not take the screenshot')
+            shutil.copyfile(c.shot_file, a.shot)
+    except Stop as e:
+        ok = False; print(f'FAIL: {e}')
+    except BaseException:
+        c.stop(); raise
+    if not ok: c.shot(); shutil.copyfile(c.shot_file, f'{c.shot_file}.fail.png') if c.shot_file.exists() else None
+    log('all passed' if ok else f'failed; screenshot: {c.shot_file}.fail.png')
+    if a.keep: pass
+    elif not match: c.stop()
+    else:
+        try: c.park()
+        except Stop as e:
+            if c.shot_file.exists(): shutil.copyfile(c.shot_file, f'{c.shot_file}.park.png')
+            log(f'could not park the game, closing it ({e}); screenshot: {c.shot_file}.park.png'); c.stop()
+    sys.exit(0 if ok else 1)
+main()

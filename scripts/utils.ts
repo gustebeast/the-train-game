@@ -89,7 +89,7 @@ function cleanDist(): void {
       return;
     } catch (e) {
       if (attempt === 2) break;
-      execSync('powershell -NoProfile -Command "Start-Sleep -Milliseconds 700"', { stdio: 'ignore' });
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 700); // sleep
     }
   }
   // Still held. Remove what we can, and say what is stuck rather than failing.

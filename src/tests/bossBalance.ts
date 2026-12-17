@@ -563,10 +563,8 @@ function runArenaFights(comp: Comp, t: TestReporter,
 
 // Registered the same way as the single fights above, as 'bf' + name, and for
 // the same reason: these are balance runs with no pass condition, about three
-// minutes each, and the suite's documented sweep excludes 'bf' -- which is the
-// only name the source scan sees here. Run them by name through
-// Invoke-MapTests (e.g. -Tests bfarenamixed); run-test.ps1's preflight looks
-// for the literal name and would need -SkipSelfTest.
+// minutes each, and the suite's documented sweep excludes 'bf' -- so run
+// them by name: wc3-test --timeout 400 bfarenamixed.
 //
 // bfarenamixedsolo is the real arena alone, as the game fights it: the
 // baseline the parallel copies were checked against before being trusted.

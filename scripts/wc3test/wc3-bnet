@@ -1,0 +1,12 @@
+#!/bin/bash
+# wc3-bnet <copy> [args...]: open one copy's Battle.net app on the CURRENT display.
+# The user runs this to sign a test copy in; wc3-test runs it inside a hidden display to start the game.
+set -eu
+copy=$1; shift
+wc3=${WC3_HOME:-$HOME/WC3}; root=$wc3/copies/$copy
+export STEAM_COMPAT_DATA_PATH=$root STEAM_COMPAT_CLIENT_INSTALL_PATH=$wc3/steam-stub
+export PROTONFIXES_DISABLE=1 SteamAppId=0 SteamGameId=0 UMU_ID=
+export DXVK_FILTER_DEVICE_NAME=${DXVK_FILTER_DEVICE_NAME-Radeon}
+# --disable-gpu: the app's login page is solid black on this laptop without it.
+[ $# -gt 0 ] || set -- --disable-gpu
+exec "$wc3/proton/GE-Proton11-19-x86_64/proton" run "$root/pfx/drive_c/Program Files (x86)/Battle.net/Battle.net.exe" "$@"

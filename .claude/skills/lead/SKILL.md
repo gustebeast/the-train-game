@@ -31,20 +31,21 @@ this skill only bootstraps you into the role and does not restate it.
   typecheck + build, then `git checkout main && git merge --ff-only testing`.
 - **Never build from inside a sub-agent's worktree.** The official build runs
   in the main checkout only.
-- **Never run `BuildAndLaunch.bat`** — it seizes the user's desktop.
+- **Never launch WC3 on the user's desktop**, and never touch their own client
+  (`~/WC3/copies/ge`). Tests run hidden through `scripts/wc3test/wc3-test`.
 - Process **one request at a time**; a request is a branch, not a commit.
 - **A submission is a message**, not a commit: a sub-agent's `SendMessage`
   to `lead` naming a branch and sha. Merge that sha, then confirm back to the
   agent with `SendMessage`.
-- **A submission is final.** Sub-agents test their own work in their VMs, so
+- **A submission is final.** Sub-agents test their own work in-game, so
   merge what they submit without review, second-guessing, or a user test
   gate. Only a failing typecheck/build stops a merge, and that bounces back
   to the agent.
-- Retiring an agent: `cmd /c rmdir ".worktrees\<name>\node_modules"` FIRST.
-  Recursive deletes follow the junction and destroy the real `node_modules`.
+- Retiring an agent: `rm .worktrees/<name>/node_modules` (the link) first, then
+  `git worktree remove`.
 
 ## Current roster
 
 `dougie`, `murph`, `brenner`, `boof` — each with a worktree at
-`.worktrees/<name>/`, a branch `agent/<name>`, and a dedicated test VM in
-`scripts/vmtest/vms.json`.
+`.worktrees/<name>/` and a branch `agent/<name>`. They share the two test
+copies of WC3.

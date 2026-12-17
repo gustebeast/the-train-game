@@ -1,0 +1,13 @@
+#!/bin/bash
+# wc3-run <copy> <windows exe> [args...]: run a program of one WC3 copy on its own hidden 1280x720 display.
+# The display's name is written to <copy>/display so other tools can reach it.
+# Uses GE-Proton: plain Wine 11.23 runs the game but draws black menus.
+set -eu
+copy=$1; exe=$2; shift 2
+wc3=${WC3_HOME:-$HOME/WC3}; root=$wc3/copies/$copy
+export STEAM_COMPAT_DATA_PATH=$root STEAM_COMPAT_CLIENT_INSTALL_PATH=$wc3/steam-stub
+export PROTONFIXES_DISABLE=1 SteamAppId=0 SteamGameId=0 UMU_ID=
+export DXVK_FILTER_DEVICE_NAME=${DXVK_FILTER_DEVICE_NAME-Radeon}
+unset DISPLAY WAYLAND_DISPLAY
+exec gamescope --backend headless --prefer-vk-device "${WC3_GPU:-1002:150e}" -W 1280 -H 720 -w 1280 -h 720 -r 30 -- \
+  bash -c 'echo "$DISPLAY" > "$0/display"; exec "$@"' "$root" "$wc3/proton/GE-Proton11-19-x86_64/proton" run "$exe" "$@"
